@@ -3,14 +3,14 @@
   "id": 5,
   "slug": "3x7-bore",
   "title": "3x7 Bore",
-  "description": "3x7 Bore (1.11-1.12.2)\n\nSmall 3x7 bore, duper layout for 1.13 is made by [Vitamin C](discord://-/users/465549389197344768) changed to 1.12 by me and wiring\n- carts need to be pushed into place",
+  "description": "3x7 Bore (1.11-1.12.2)\n\n- Carts need to be pushed into place",
   "sections": [
     {
       "title": "How to Use",
       "body": "- Stand on the glowstone and open the fence gate"
     }
   ],
-  "credits": "Vitamin",
+  "credits": "[Vitamin_C](discord://-/users/465549389197344768): Original 1.13 Duper Design",
   "category": {
     "id": "1467133891373432832",
     "name": "terraforming"
@@ -61,7 +61,7 @@
   "images": [
     "images/image.png"
   ],
-  "revision": 2,
+  "revision": 4,
   "archivedAt": "2026-02-19T11:56:34.996Z",
   "discord": {
     "submissionThread": null,

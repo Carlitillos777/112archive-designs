@@ -3,14 +3,13 @@
 **Category:** terraforming  
 **Tags:** Tunnel Bore  
 **Authors:** Aqkrm  
-**Archived:** 2026-02-19 (revision 2)
+**Archived:** 2026-02-19 (revision 4)
 
 ![3x7 Bore](images/image.png)
 
 3x7 Bore (1.11-1.12.2)
 
-Small 3x7 bore, duper layout for 1.13 is made by [Vitamin C](discord://-/users/465549389197344768) changed to 1.12 by me and wiring
-- carts need to be pushed into place
+- Carts need to be pushed into place
 
 ## How to Use
 
@@ -18,7 +17,7 @@ Small 3x7 bore, duper layout for 1.13 is made by [Vitamin C](discord://-/users/4
 
 ## Credits
 
-Vitamin
+[Vitamin_C](discord://-/users/465549389197344768): Original 1.13 Duper Design
 
 ## Files
 
