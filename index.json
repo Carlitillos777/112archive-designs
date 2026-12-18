@@ -28,5 +28,19 @@
       "Tunnel Bore"
     ],
     "updatedAt": "2026-12-18T12:44:34.767Z"
+  },
+  {
+    "id": 48,
+    "slug": "crispms-v1-1",
+    "title": "CrispMS v1.1",
+    "category": "full-systems",
+    "tags": [
+      "Large",
+      "Bulk",
+      "Multi Item Sorting",
+      "Chest Hall",
+      "Hybrid Hall"
+    ],
+    "updatedAt": "2026-12-18T21:02:38.725Z"
   }
 ]

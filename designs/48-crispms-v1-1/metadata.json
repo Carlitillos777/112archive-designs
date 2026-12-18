@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "id": 48,
+  "slug": "crispms-v1-1",
+  "title": "CrispMS v1.1",
+  "description": "CrispMS v1.1 is a filter based main storage comprised of components than will be or are archived here in 12MCA. It is designed to mimic YAMS pre-autocrafter so modern players coming to 1.12 have something they are familiar with.",
+  "sections": [
+    {
+      "title": "Features",
+      "body": "- Bulk half-slice capacity: \nTop display - 1,204,416 \nBottom display - 1,294,272 items\n- Empty box reserve compatible with stacked boxes (34,048 max capacity)\n- Most filters easily accessible\n- Detects if reliable chunk loading is active\n- Uses E11even's set based unloader with 16 slices for 64 stackables and 1 for 16 stackables\n- Separates and sorts unstackables and empty boxes"
+    },
+    {
+      "title": "Performance",
+      "body": "- Hardware: Ryzen7 2700x w/ Rtx2070\n- Idle - 1.5-4mspt\n- Active 8-13mspt"
+    },
+    {
+      "title": "Considerations",
+      "body": "- This MS will constantly be updated with feedback from the community and my own ideas"
+    },
+    {
+      "title": "Notes",
+      "body": "- Within this thread there will be a building guide, pictures and FAQ. Changelogs for new iterations will be within the updated posts"
+    }
+  ],
+  "credits": "Skyzy, Etikle, TPS Nighthunter, TisUnfortunate, [e11even](discord://-/users/320010821671583744) Acaciachan, Pyra, Obi, Camphorwood, [Carlitos777](discord://-/users/469256772440293417), [FloppyDonkey](discord://-/users/164989359148367873), Javier Rubik, Kizu, Lukeem, Data, Thop48, Wes , Blackcat, Hubibubi, Wes, [NCP16](discord://-/users/1028501542875172898),",
+  "category": {
+    "id": "1467134245465096406",
+    "name": "full-systems"
+  },
+  "tags": [
+    {
+      "id": "1467136692765855785",
+      "name": "Large"
+    },
+    {
+      "id": "1467136705642631386",
+      "name": "Bulk"
+    },
+    {
+      "id": "1467136732058353705",
+      "name": "Multi Item Sorting"
+    },
+    {
+      "id": "1467136751859667046",
+      "name": "Chest Hall"
+    },
+    {
+      "id": "1467157673043693710",
+      "name": "Hybrid Hall"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": "383474409270149121",
+      "name": "Crispy Cade"
+    }
+  ],
+  "relations": [],
+  "links": [],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "CrispMS8.png",
+      "size": 561854,
+      "sha256": "c4ecc6608402c2e7ae1f79117cb3d5b3c7bea8064e4de6ba974ccbb2316cf210",
+      "meta": null,
+      "path": "images/CrispMS8.png"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "CrispMS1.webp",
+      "size": 219896,
+      "sha256": "c6032d40a65194f0b102e1ec96545e6ec3c0f563b82b3d147a792b00ddeb3427",
+      "meta": null,
+      "path": "images/CrispMS1.webp"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "CrispMS2.webp",
+      "size": 209810,
+      "sha256": "07880f3a2880f4981114c87c7b6989ef2bc935b9955feeff43f517c5280fe01c",
+      "meta": null,
+      "path": "images/CrispMS2.webp"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "CrispMS3.webp",
+      "size": 234702,
+      "sha256": "478ac3ccb5505f1063887c12050f31d389c91f0da0273bb40fe5242c9d4b5cda",
+      "meta": null,
+      "path": "images/CrispMS3.webp"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "CrispMS4.webp",
+      "size": 344550,
+      "sha256": "7398f09beb42b649360292066107fec6a05a8d2b891b524e56e0b248aaeadcf6",
+      "meta": null,
+      "path": "images/CrispMS4.webp"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "CrispMS5.webp",
+      "size": 168186,
+      "sha256": "0cc196d5a3dd2a395509ec32ddf5050fe86fd313c6a5e0b0a7e26f953fabf74e",
+      "meta": null,
+      "path": "images/CrispMS5.webp"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "CrispMS6.webp",
+      "size": 190160,
+      "sha256": "2c078a8775d7170699a74b5b1e515a480243c59fbd5e6d79bf26eaffcd26f4b8",
+      "meta": null,
+      "path": "images/CrispMS6.webp"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "CrispMS7.webp",
+      "size": 257446,
+      "sha256": "758cb2b61b6865deb9da882e801ffca8f7cd56df6040cbae1fff8c40b445bedf",
+      "meta": null,
+      "path": "images/CrispMS7.webp"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "CrispMS v1.1.litematic",
+      "size": 138422,
+      "sha256": "dfb38c5ff8e70fb08c046e4fbcd22b9845c198cc3a6a2ecdeea2bd99532d4ea8",
+      "meta": {
+        "size": [
+          110,
+          65,
+          57
+        ],
+        "regions": 1,
+        "totalBlocks": 62261,
+        "dataVersion": 1343
+      },
+      "path": "schematics/CrispMS v1.1.litematic"
+    },
+    {
+      "kind": "world",
+      "label": "",
+      "filename": "CrispMS v1.zip",
+      "size": 2491520,
+      "sha256": "699df6b41788be14da9432602c46709b39881e36d6c47a9fb630cacf323361da",
+      "meta": null,
+      "path": "worlds/CrispMS v1.zip"
+    }
+  ],
+  "images": [
+    "images/CrispMS8.png",
+    "images/CrispMS1.webp",
+    "images/CrispMS2.webp",
+    "images/CrispMS3.webp",
+    "images/CrispMS4.webp",
+    "images/CrispMS5.webp",
+    "images/CrispMS6.webp",
+    "images/CrispMS7.webp"
+  ],
+  "revision": 1,
+  "archivedAt": "2026-12-18T21:02:38.725Z",
+  "discord": {
+    "submissionThread": "1583590251753115761",
+    "archiveThread": null
+  }
+}
