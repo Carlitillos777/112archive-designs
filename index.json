@@ -18,5 +18,15 @@
       "Tunnel Bore"
     ],
     "updatedAt": "2026-12-18T12:27:37.040Z"
+  },
+  {
+    "id": 5,
+    "slug": "3x7-bore",
+    "title": "3x7 Bore",
+    "category": "terraforming",
+    "tags": [
+      "Tunnel Bore"
+    ],
+    "updatedAt": "2026-12-18T12:32:49.604Z"
   }
 ]
