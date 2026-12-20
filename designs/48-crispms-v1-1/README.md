@@ -3,7 +3,7 @@
 **Category:** full-systems  
 **Tags:** Large, Bulk, Multi Item Sorting, Chest Hall, Hybrid Hall  
 **Authors:** Crispy Cade  
-**Archived:** 2026-12-18 (revision 1)
+**Archived:** 2026-12-18 (revision 2)
 
 ![CrispMS v1.1](images/CrispMS8.png)
 
@@ -42,6 +42,30 @@ Skyzy, Etikle, TPS Nighthunter, TisUnfortunate, [e11even](discord://-/users/3200
 
 - [CrispMS v1.1.litematic](schematics/CrispMS%20v1.1.litematic)
 - [CrispMS v1.zip](worlds/CrispMS%20v1.zip)
+
+## How to setup CUD switch:
+
+The images below are of the default state. To build place the frame and item, place the comp then put the empty bucket in the dispenser
+
+![](images/4_image.png)
+![](images/5_image.png)
+![](images/6_image.png)
+
+## Bulk Call filters
+
+![](images/1_image.png)
+![](images/2_image.png)
+![](images/3_image.png)
+
+## How to use the call system:
+
+- Flick lever to unlock bulk loaders
+- Take one of each item type you want to call from the double chests
+- Place all call tokens in shulker on left
+- Press button to send box
+This will call any partial boxes of the item types placed into the shulker. Those boxes will be sent to the bulk sorters and make their way into the displays if able
+
+![](images/image.png)
 
 ## Images
 

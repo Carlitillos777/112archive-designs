@@ -131,6 +131,69 @@
       "path": "images/CrispMS7.webp"
     },
     {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 155699,
+      "sha256": "95baee214ef04a1400aa0236f47da1dab3f2ca0598b407facd91ba548c3caad7",
+      "meta": null,
+      "path": "images/image.png"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 92483,
+      "sha256": "ad9293fb6f93cb863f2c48c162a3bab00e2f76391edc849d362fa40adf397e6e",
+      "meta": null,
+      "path": "images/1_image.png"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 954,
+      "sha256": "684a0fbff1eb6fd18ea8879989e87c4e3a1e1c3b1e35de053812a111e229cad8",
+      "meta": null,
+      "path": "images/2_image.png"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 1255,
+      "sha256": "f94ce82bda69cf4a21c2df4137d8d428795fa5e98967ed90603a9f5f0fa333d1",
+      "meta": null,
+      "path": "images/3_image.png"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 77980,
+      "sha256": "c76d611485925a636ca35b76502fe1367f460fc6282d8f3cc632293880bd15a0",
+      "meta": null,
+      "path": "images/4_image.png"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 62814,
+      "sha256": "01048a355966e3d950c029be0cf40e7ea7737a5b5ba268115e7dd0911cba91bb",
+      "meta": null,
+      "path": "images/5_image.png"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 1162,
+      "sha256": "d1e6b20c0ae4a09c6ddad4568f369999f3ce7255aeb56006063a2c740b0913aa",
+      "meta": null,
+      "path": "images/6_image.png"
+    },
+    {
       "kind": "schematic",
       "label": "",
       "filename": "CrispMS v1.1.litematic",
@@ -168,7 +231,34 @@
     "images/CrispMS6.webp",
     "images/CrispMS7.webp"
   ],
-  "revision": 1,
+  "extras": [
+    {
+      "title": "How to setup CUD switch:",
+      "body": "The images below are of the default state. To build place the frame and item, place the comp then put the empty bucket in the dispenser",
+      "images": [
+        "images/4_image.png",
+        "images/5_image.png",
+        "images/6_image.png"
+      ]
+    },
+    {
+      "title": "Bulk Call filters",
+      "body": "",
+      "images": [
+        "images/1_image.png",
+        "images/2_image.png",
+        "images/3_image.png"
+      ]
+    },
+    {
+      "title": "How to use the call system:",
+      "body": "- Flick lever to unlock bulk loaders\n- Take one of each item type you want to call from the double chests\n- Place all call tokens in shulker on left\n- Press button to send box\nThis will call any partial boxes of the item types placed into the shulker. Those boxes will be sent to the bulk sorters and make their way into the displays if able",
+      "images": [
+        "images/image.png"
+      ]
+    }
+  ],
+  "revision": 2,
   "archivedAt": "2026-12-18T21:02:38.725Z",
   "discord": {
     "submissionThread": "1583590251753115761",
