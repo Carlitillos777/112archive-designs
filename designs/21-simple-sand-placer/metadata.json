@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": 21,
+  "slug": "simple-sand-placer",
+  "title": "Simple Sand Placer",
+  "description": "- Simple sand placer designed for aiding in draining small areas\n- Also useful for walls if you're super lazy",
+  "sections": [
+    {
+      "title": "How to Use",
+      "body": "Stand in the cauldron and place gravity blocks against the side of the glass block"
+    }
+  ],
+  "credits": "",
+  "category": {
+    "id": "1467135440204075092",
+    "name": "helper-machines"
+  },
+  "tags": [
+    {
+      "id": "1476169567179898940",
+      "name": "Wall Placer"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": "434843896678318090",
+      "name": "Raven█"
+    }
+  ],
+  "relations": [],
+  "links": [],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 141057,
+      "sha256": "061e1625f28343a23130e9bf3efc4de650479d9ac7eb34e6836f93ca7982a133",
+      "meta": null,
+      "path": "images/image.png"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "Raven_Simple_Sand_Placer.litematic",
+      "size": 458,
+      "sha256": "3ce134f89a26843f2ce57edfb5de8def00df082d501cd23929ee02a4510d7b45",
+      "meta": null,
+      "path": "schematics/Raven_Simple_Sand_Placer.litematic"
+    }
+  ],
+  "images": [
+    "images/image.png"
+  ],
+  "extras": [],
+  "revision": 2,
+  "archivedAt": "2026-04-14T21:26:19.588Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584531990940491846"
+  }
+}
