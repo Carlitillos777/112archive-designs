@@ -20,6 +20,16 @@
     "updatedAt": "2026-12-18T12:27:37.040Z"
   },
   {
+    "id": 5,
+    "slug": "3x7-bore",
+    "title": "3x7 Bore",
+    "category": "terraforming",
+    "tags": [
+      "Tunnel Bore"
+    ],
+    "updatedAt": "2026-12-18T12:44:34.767Z"
+  },
+  {
     "id": 45,
     "slug": "1728-furnace-array",
     "title": "1728 Furnace Array",
