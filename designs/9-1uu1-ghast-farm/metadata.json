@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "id": 9,
+  "slug": "1uu1-ghast-farm",
+  "title": "1uu1 Ghast Farm",
+  "description": "",
+  "sections": [
+    {
+      "title": "Notes",
+      "body": "- 1 Dimension Farm\n- All 1st Subchunk\n- When the farm is off, ghast cant see the player"
+    },
+    {
+      "title": "Rates",
+      "body": "1 mobcap\n- 10570 Ghast tears/h\n- 13220 Gunpowder/h\n\n2 mobcaps\n- 12210 Ghast tears/h\n- 15270 Gunpowder/h"
+    },
+    {
+      "title": "Performance",
+      "body": "Testing Environment: i9 9900k\n- 1 Mobcap: 20mspt\n- 2 Mobcap: 20mspt"
+    },
+    {
+      "title": "Cons",
+      "body": "- Farm is Directional, Locational and Java Version specific, Java version used in World Download is Java 8"
+    }
+  ],
+  "credits": "[OreoLamp](discord://-/users/230011859082674180):  Spawnpad/Ice Layout",
+  "category": {
+    "id": "1467131654219894878",
+    "name": "mob-farms"
+  },
+  "tags": [
+    {
+      "id": "1467143846331809857",
+      "name": "Hostile"
+    },
+    {
+      "id": "1467143908256649327",
+      "name": "Single Dim"
+    },
+    {
+      "id": "1467143997419159623",
+      "name": "Single Mobcap"
+    },
+    {
+      "id": "1467144026808520895",
+      "name": "Multi Mobcap"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": null,
+      "name": "[1uu1](discord://-/users/418135861956444170)"
+    }
+  ],
+  "relations": [],
+  "links": [
+    {
+      "kind": "other",
+      "url": "https://drive.google.com/file/d/1-EweqtrmaZdEt1AnFNk7rxgfVMPswMDd/view?usp=sharing",
+      "title": "World Download"
+    }
+  ],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 245769,
+      "sha256": "518cabdf637929e025e2891addb70bf2fc34b469c658adbf2d78c0539281a051",
+      "meta": null,
+      "path": "images/image.png"
+    }
+  ],
+  "images": [
+    "images/image.png"
+  ],
+  "extras": [],
+  "revision": 2,
+  "archivedAt": "2026-02-24T16:02:55.498Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584531006675755038"
+  }
+}

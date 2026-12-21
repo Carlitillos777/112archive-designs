@@ -63,6 +63,19 @@
     "updatedAt": "2026-12-20T17:00:26.305Z"
   },
   {
+    "id": 9,
+    "slug": "1uu1-ghast-farm",
+    "title": "1uu1 Ghast Farm",
+    "category": "mob-farms",
+    "tags": [
+      "Hostile",
+      "Single Dim",
+      "Single Mobcap",
+      "Multi Mobcap"
+    ],
+    "updatedAt": "2026-12-20T17:10:44.600Z"
+  },
+  {
     "id": 45,
     "slug": "1728-furnace-array",
     "title": "1728 Furnace Array",
