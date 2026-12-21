@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "id": 42,
+  "slug": "192k-concrete-factory-w-egg-support",
+  "title": "192k Concrete Factory w/ Egg Support",
+  "description": "One of the fastest duper designs plus an end side with concrete conversion and tnt chamber",
+  "sections": [
+    {
+      "title": "Features",
+      "body": "- Powder/Block selection\n- Waterstream for egg duper compatibility"
+    },
+    {
+      "title": "Notes",
+      "body": "- Lever on the platform switches between powder and blocks. OFF is for powder and ON is for blocks\n- Duper is set up for all 16 colors but switching is easy. On each side break the line of redstone blocks powering the pistons then replace duped block lines as needed\nAttached is a comprehensive storage capable of handling up to 198k items/hr or 22xhs with sorting for all concrete colors both powder and blocks as well as deggs, gravel and both types of sand"
+    }
+  ],
+  "credits": "Concrete factory by: [Elí](discord://-/users/762496704410550282) \nModifications by:  [is bad](discord://-/users/405888649125953548) \nReceiving Platform - [is bad](discord://-/users/405888649125953548) \nBox Loaders - [HEIlZMaker](discord://-/users/298337622869147648) , [Crispy Cade](discord://-/users/383474409270149121) \nisFull - [金合欢喵~ AcaciaMeow](discord://-/users/656864003242328064) \nBox Sorter - [金合欢喵~ AcaciaMeow](discord://-/users/656864003242328064) \nBulk Slice - Chronos Server",
+  "category": {
+    "id": "1467132273731305675",
+    "name": "dupers"
+  },
+  "tags": [
+    {
+      "id": "1467145076936544256",
+      "name": "Gravity"
+    }
+  ],
+  "authors": [],
+  "relations": [],
+  "links": [],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "192k_Concrete_Factory.png",
+      "size": 4352610,
+      "sha256": "7b19231ca5e1e144cd192615781a29c8649c877730d2c216ccbe5fbe571956bc",
+      "meta": null,
+      "path": "images/192k_Concrete_Factory.png"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "192k_Concrete_Factory_w_Storage_and_Collection1.png",
+      "size": 4786350,
+      "sha256": "1b6060f79752c349416bba9cf01664c0ccab47822ac8202f607096e9c5c7c52e",
+      "meta": null,
+      "path": "images/192k_Concrete_Factory_w_Storage_and_Collection1.png"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "192k_Concrete_Factory.litematic",
+      "size": 3843,
+      "sha256": "2cb25c96d2cb0e32ca79fcbd6134b4bdc68a54a896f1424723b3615b2d4bdb6c",
+      "meta": null,
+      "path": "schematics/192k_Concrete_Factory.litematic"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "192k_Concrete_Factory_w_Storage_and_Collection.litematic",
+      "size": 19764,
+      "sha256": "bedb2d199ce26ce9b94e9babe2ce9dd0caf930c5f5425a4a3dbd27bdb6d2dc47",
+      "meta": null,
+      "path": "schematics/192k_Concrete_Factory_w_Storage_and_Collection.litematic"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "192k_Gravity_Block_Duper.litematic",
+      "size": 2790,
+      "sha256": "897bfef479ba8f74923797fe57c1a4fa09365942c63a10fc6774ddad35be2927",
+      "meta": null,
+      "path": "schematics/192k_Gravity_Block_Duper.litematic"
+    }
+  ],
+  "images": [
+    "images/192k_Concrete_Factory.png",
+    "images/192k_Concrete_Factory_w_Storage_and_Collection1.png"
+  ],
+  "extras": [],
+  "revision": 2,
+  "archivedAt": "2026-10-28T09:06:21.578Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584533544779391078"
+  }
+}
