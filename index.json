@@ -231,6 +231,18 @@
     "updatedAt": "2026-12-21T10:47:52.865Z"
   },
   {
+    "id": 25,
+    "slug": "28k-general-mob-farm",
+    "title": "28k General Mob Farm",
+    "category": "mob-farms",
+    "tags": [
+      "Hostile",
+      "Single Dim",
+      "Single Mobcap"
+    ],
+    "updatedAt": "2026-12-21T10:48:20.639Z"
+  },
+  {
     "id": 45,
     "slug": "1728-furnace-array",
     "title": "1728 Furnace Array",

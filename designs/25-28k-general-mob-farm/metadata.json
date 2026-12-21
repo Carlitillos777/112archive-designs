@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": 25,
+  "slug": "28k-general-mob-farm",
+  "title": "28k General Mob Farm",
+  "description": "Gnembon Mob Farm",
+  "sections": [],
+  "credits": "",
+  "category": {
+    "id": "1467131654219894878",
+    "name": "mob-farms"
+  },
+  "tags": [
+    {
+      "id": "1467143846331809857",
+      "name": "Hostile"
+    },
+    {
+      "id": "1467143908256649327",
+      "name": "Single Dim"
+    },
+    {
+      "id": "1467143997419159623",
+      "name": "Single Mobcap"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": "163756742541312000",
+      "name": "Gnembon"
+    }
+  ],
+  "relations": [],
+  "links": [],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 1126759,
+      "sha256": "877801dc3bc2fde44dd5be47fce32f6c04c1ac7c2eed2904fdc3f0f85c611567",
+      "meta": null,
+      "path": "images/image.png"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "28k_General_Mob_Farm_by_Gnembon.litematic",
+      "size": 4263,
+      "sha256": "bf33bc2e68cc45e77337f2a14c72951ce53c268399be950713be5f19dcf30bb3",
+      "meta": null,
+      "path": "schematics/28k_General_Mob_Farm_by_Gnembon.litematic"
+    }
+  ],
+  "images": [
+    "images/image.png"
+  ],
+  "extras": [],
+  "revision": 2,
+  "archivedAt": "2026-05-26T23:21:56.580Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584532246210019452"
+  }
+}
