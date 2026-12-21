@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": 33,
+  "slug": "schematicpreview-1-12-2",
+  "title": "SchematicPreview-1.12.2",
+  "description": "Litematica addon for Minecraft 1.12.2 with LiteLoader that brings the features of the mod [DimasKama/SchematicPreview](https://github.com/DimasKama/SchematicPreview) to 1.12.2 \nGithub: https://github.com/froyln/SchematicPreview-1.12/ \nDownload 1.0.1: [here](https://github.com/froyln/SchematicPreview-1.12/releases/download/v1.0.1/schematicpreview-liteloader-1.12.2-1.0.1.litemod)",
+  "sections": [
+    {
+      "title": "Features",
+      "body": "- **Schematic previews** — live 3D preview of the selected schematic in the Litematica browser side panel: drag to rotate, scroll to zoom, fullscreen and free-camera modes, save or copy the preview as PNG.\n- **Browser entry previews** — small per-entry previews in the list layout, or 3/4/5-column tile layouts; switch with the button next to the path bar.\n- **Replace** button in the material list — swap every block of one type inside the schematic.\n- **Save / Save as** in the material list — write a schematic edited with Replace back to disk without loading or placing it.\n- **Open schematics folder** button in Litematica's main menu — opens the schematics directory in your file manager.\n\n**NOTE:**  Version 1.0.0 has a bug when you replace multiples blocks with the replace button"
+    }
+  ],
+  "credits": "",
+  "category": {
+    "id": "1467138508069273667",
+    "name": "mods-and-resource-packs"
+  },
+  "tags": [
+    {
+      "id": "1467149281734426654",
+      "name": "Mod"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": "339535643845853185",
+      "name": "Kisde"
+    }
+  ],
+  "relations": [],
+  "links": [
+    {
+      "kind": "other",
+      "url": "https://github.com/froyln/SchematicPreview-1.12/",
+      "title": ""
+    }
+  ],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 112002,
+      "sha256": "b2d00a1ef5b746682daa232370fbea4604817de541e4ffeabb784ab74b894c13",
+      "meta": null,
+      "path": "images/image.png"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 171372,
+      "sha256": "e858fc3c1900ddc8a11df5eb88890f8b4eea3e2b1d5ed6f28cd5a62fa0282e25",
+      "meta": null,
+      "path": "images/1_image.png"
+    }
+  ],
+  "images": [
+    "images/image.png",
+    "images/1_image.png"
+  ],
+  "extras": [],
+  "revision": 2,
+  "archivedAt": "2026-09-23T05:42:39.430Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584532821102432276"
+  }
+}
