@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": 32,
+  "slug": "8-skulls-min-fortress-farm",
+  "title": "8 Skulls/min Fortress Farm",
+  "description": "A fortress farm for 1.12 that uses conveyors to push mobs into a kill chamber in 1 dimension.",
+  "sections": [
+    {
+      "title": "Versions",
+      "body": "- 1.12.2"
+    },
+    {
+      "title": "Features",
+      "body": "- Low lifetime\n- Uses 4 different conveyors to have the mobs put into 1 place\n- Uses minecart looting which takes up zero duribility\n- The height map is perfectly clear of any wiring"
+    },
+    {
+      "title": "Rates",
+      "body": "- Bones : 26.4k\n- Blaze Rods : 22.3k\n- Coal : 13.2k\n- Gold Nugget : 10.2k\n- Arrow : 5.5k\n- Wither Skeleton Skull : 480"
+    },
+    {
+      "title": "Performance",
+      "body": "- Test environment: CPU 5600x without Lithium\n- Idle: 3mspt\n- Active: 13.2mspt"
+    },
+    {
+      "title": "Notes",
+      "body": "- Laggy on client due to piston animation\n- Has some loss\n- Uses double snow layers which are a bit annoying to place\n- Lots of pumpkin prefill\n- Has a lot of togglestates but as long as it's built right will not be breakable\n- When pasting the farm in creative on any version you need to update the droppers in Figure 1, 2, 3 and the comparators with a redstone block in the middle in Figure 4 on both sides.\n- Make sure to remove the block or observer that the dropper is powering when doing this ^\n- If you're building this on vanilla 12 make sure to **CHECK** your observer on place\n- Prefill all the hoppers, droppers, and dispeners like shown on Figure 5\n- Fill the kill chamber with 20 carts"
+    },
+    {
+      "title": "How to use",
+      "body": "1. Flick the lever to toggle the farm\n2. Put your crosshair in relation to like in Figure 6\n3. Attack at interval 11"
+    }
+  ],
+  "credits": "- [camphorwood](discord://-/users/444883614761746436): Concept and wiring inspirations\n- [FloppyDonkey](discord://-/users/164989359148367873): 20 bps conveyor and 20 vertical bps conveyor\n- Ken2000 : 20 wide vertical bps conveyor and 15 wide bps conveyor",
+  "category": {
+    "id": "1467131654219894878",
+    "name": "mob-farms"
+  },
+  "tags": [
+    {
+      "id": "1467143846331809857",
+      "name": "Hostile"
+    },
+    {
+      "id": "1467143908256649327",
+      "name": "Single Dim"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": "451505385501884416",
+      "name": "Hatred"
+    }
+  ],
+  "relations": [],
+  "links": [],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 784572,
+      "sha256": "d10821bfb118816e4237fdbd375d4fe6077e14d2b1d1879fb88f902b3b204dfe",
+      "meta": null,
+      "path": "images/image.png"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 734185,
+      "sha256": "d3ce81f2a66be7cbed5c6f3704f29a4c6f9acd38117eceb76f78f1bc395f2735",
+      "meta": null,
+      "path": "images/1_image.png"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "8_Skull-min_Fortress_Farm.litematic",
+      "size": 16005,
+      "sha256": "091ded6b0bbf443e7cb2a8fc9089b054958171735d57d979b7d62027c6944680",
+      "meta": null,
+      "path": "schematics/8_Skull-min_Fortress_Farm.litematic"
+    }
+  ],
+  "images": [
+    "images/image.png",
+    "images/1_image.png"
+  ],
+  "extras": [],
+  "revision": 2,
+  "archivedAt": "2026-09-12T00:43:37.373Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584532783609544724"
+  }
+}
