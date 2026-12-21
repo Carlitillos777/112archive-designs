@@ -86,6 +86,16 @@
     "updatedAt": "2026-12-21T10:21:36.742Z"
   },
   {
+    "id": 11,
+    "slug": "16-furnace-array",
+    "title": "16 Furnace Array",
+    "category": "peripherals",
+    "tags": [
+      "Furnace Array"
+    ],
+    "updatedAt": "2026-12-21T10:24:07.522Z"
+  },
+  {
     "id": 45,
     "slug": "1728-furnace-array",
     "title": "1728 Furnace Array",

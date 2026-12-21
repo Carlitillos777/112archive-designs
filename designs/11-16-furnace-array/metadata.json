@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": 11,
+  "slug": "16-furnace-array",
+  "title": "16 Furnace Array",
+  "description": "",
+  "sections": [
+    {
+      "title": "Features",
+      "body": "- Entityless\n- Precision\n- Equal fuel distribution, allowing the array to run on low fuel"
+    },
+    {
+      "title": "Video Instruction",
+      "body": "https://www.youtube.com/watch?v=7nzmPAGhyqI&t=52s"
+    },
+    {
+      "title": "Notes",
+      "body": "- Tutorial itself is for 1.13+, and 1.12 version is shown at 2:40 in the video\n- Only uses coal or charcoal\n- Does not have shulker box input"
+    }
+  ],
+  "credits": "",
+  "category": {
+    "id": "1467135205193154610",
+    "name": "peripherals"
+  },
+  "tags": [
+    {
+      "id": "1467147141938937867",
+      "name": "Furnace Array"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": null,
+      "name": "[Robot](discord://-/users/459948835205283861)"
+    }
+  ],
+  "relations": [],
+  "links": [],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 631428,
+      "sha256": "41970e780bcea1ed6f1bf6753a57c20b2a69a1a7d1725e5e883001513553ab13",
+      "meta": null,
+      "path": "images/image.png"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "Robot_16_Furnace_Array_Bare.litematic",
+      "size": 2224,
+      "sha256": "6a17bc50715c7224f6f54dfdc8b23867df20290efc0b7a1c3dc1bc1d1b974559",
+      "meta": null,
+      "path": "schematics/Robot_16_Furnace_Array_Bare.litematic"
+    },
+    {
+      "kind": "schematic",
+      "label": "Version with Deco",
+      "filename": "Robot_16_Furnace_Array_wth_Deco.litematic",
+      "size": 2285,
+      "sha256": "6166c9c836d764e62cec1b901e8a426fa75dbdf846039f72f3bf464a4f719d0c",
+      "meta": null,
+      "path": "schematics/Robot_16_Furnace_Array_wth_Deco.litematic"
+    },
+    {
+      "kind": "schematic",
+      "label": "Thinner Version",
+      "filename": "Slim_Robot_Furnace.litematic",
+      "size": 2083,
+      "sha256": "7bd53021c3121299aa4549eb1f6561713ca52e6349e4bd0ffe61cfdeaca578cc",
+      "meta": null,
+      "path": "schematics/Slim_Robot_Furnace.litematic"
+    }
+  ],
+  "images": [
+    "images/image.png"
+  ],
+  "extras": [],
+  "revision": 2,
+  "archivedAt": "2026-02-26T12:16:17.908Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584531115232858124"
+  }
+}
