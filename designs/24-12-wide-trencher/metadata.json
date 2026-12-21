@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "id": 24,
+  "slug": "12-wide-trencher",
+  "title": "12 Wide Trencher",
+  "description": "",
+  "sections": [
+    {
+      "title": "How to use",
+      "body": "- Fence gate is the on/off\n- Don't turn off while moving forward\n- Requires 2x12 trench\n- Remove immovables within trench area"
+    }
+  ],
+  "credits": "Dupers and Timings Modifications by [Aqkrm](discord://-/users/781503242373693451) and [Spindle](discord://-/users/301295716066787332)",
+  "category": {
+    "id": "1467133891373432832",
+    "name": "terraforming"
+  },
+  "tags": [
+    {
+      "id": "1467145559117664420",
+      "name": "Trencher"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": "798333398774579210",
+      "name": "Sg"
+    },
+    {
+      "discordId": "327851602247548928",
+      "name": "DividedByZero"
+    },
+    {
+      "discordId": "433057879864377344",
+      "name": "Shinji"
+    }
+  ],
+  "relations": [],
+  "links": [],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 1506312,
+      "sha256": "2aadfe023539ba94d765ec8fa481ce4a6cf7efc7f8d902fea0cc42d2ef551b73",
+      "meta": null,
+      "path": "images/image.png"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "12_Wide_Trencher.litematic",
+      "size": 3866,
+      "sha256": "ec9002838c2dad0f20df480a66576f440cbb08107afaf13d1c622e9980d03876",
+      "meta": null,
+      "path": "schematics/12_Wide_Trencher.litematic"
+    }
+  ],
+  "images": [
+    "images/image.png"
+  ],
+  "extras": [],
+  "revision": 2,
+  "archivedAt": "2026-05-03T19:43:22.649Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584532122968920064"
+  }
+}
