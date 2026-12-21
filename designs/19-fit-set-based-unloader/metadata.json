@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "id": 19,
+  "slug": "fit-set-based-unloader",
+  "title": "FIT Set Based Unloader",
+  "description": "Box unloader array that speeds up sorting processes by unloading multiple different item type boxes simultaneously without unloading single item types too fast for 1x filters.",
+  "sections": [
+    {
+      "title": "Features",
+      "body": "- 16 Slices for a max unloading speed of 144,000/hr\n- Pause lever which will stop unloader after current batch of boxes in slices is done\n- Stack size independant batching through use of a dedicated slice for 16 stackables\n- 64 stackable batched to 17, 16 stackables batched to 5\n- Footprint 19x32x35"
+    },
+    {
+      "title": "Notes",
+      "body": "- This device does not work with inputting loose items, only shulker boxes can be inputted."
+    },
+    {
+      "title": "Number of Slices",
+      "body": "24 + one 16 stackable slice"
+    },
+    {
+      "title": "Cons",
+      "body": "- A lot of prefill"
+    },
+    {
+      "title": "IMPORTANT",
+      "body": "When testing a pasted unloader, make sure to update the comparators locking the three repeaters"
+    }
+  ],
+  "credits": "Modifications by:  [Crispy Cade](discord://-/users/383474409270149121)",
+  "category": {
+    "id": "1467134653642051668",
+    "name": "sorting-tech"
+  },
+  "tags": [
+    {
+      "id": "1467136154808619039",
+      "name": "Fixed Item Sorting"
+    },
+    {
+      "id": "1467136198106681482",
+      "name": "Parallel Processing"
+    },
+    {
+      "id": "1473757291533697156",
+      "name": "Box Processor"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": "320010821671583744",
+      "name": "E11even"
+    },
+    {
+      "discordId": "194758059757666304",
+      "name": "Ashley"
+    }
+  ],
+  "relations": [],
+  "links": [],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 4848109,
+      "sha256": "4a8c9058a20346cb4c4e034ebaff2c9a5cceb1a5d1c99c123258d8242e872801",
+      "meta": null,
+      "path": "images/image.png"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 5021936,
+      "sha256": "b918cceecee4c81f91f4eaa0151a90b418acd79168fcc4dfd1e355664cd14dec",
+      "meta": null,
+      "path": "images/1_image.png"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "1.12_FIT_Set_Based_Unloading_Array_V1.0_E11even.litematic",
+      "size": 10863,
+      "sha256": "74aab41f5c9cdc152032403284f463740ffda5658dfd102265dc844921fddc9e",
+      "meta": null,
+      "path": "schematics/1.12_FIT_Set_Based_Unloading_Array_V1.0_E11even.litematic"
+    }
+  ],
+  "images": [
+    "images/image.png",
+    "images/1_image.png"
+  ],
+  "extras": [
+    {
+      "title": "Testing Data",
+      "body": "1.12 Set Based Unloader numbers\n\nTotal Item Count for 1.12 PU-03:\n- 17,279\n\nRounds:\n- R1 3.48\n- R2 3.54\n- R3 3.36\n- R4 3.52\n- R5 3.38\n- R6 3.39\n- R7 3.27\n- R8 3.46\n- R9 3.36\n- R10 3.39\n- R11 3.49\n- R12 3.34\n- R13 3.36\n- R14 3.49\n- R15 3.33\n- R16 3.54\n- R17 3.48\n- R18 3.33\n- R19 3.34\n- R20 3.36\n\nAverage Resulting Speed:\n- 3.41x Hopperspeed",
+      "images": []
+    }
+  ],
+  "revision": 2,
+  "archivedAt": "2026-03-26T19:39:52.972Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584531800359706718"
+  }
+}
