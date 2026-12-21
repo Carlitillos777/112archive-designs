@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "id": 36,
+  "slug": "144-furnace-array",
+  "title": "144 Furnace Array",
+  "description": "**DIRECTIONAL**\n\nMid to late game furnace array designed to alleviate the current issues with the current available faster designs.",
+  "sections": [
+    {
+      "title": "Features",
+      "body": "- Box based input\n- Self contained box loop\n- Carpet dupers for fuel\n- Can accept mixed boxes\n- Can accept boxes with as few as 4 items"
+    },
+    {
+      "title": "Notes",
+      "body": "- Can be mirrored and rotated 180 degrees\n- DO NOT ROTATE 90 DEGREES\n- Final box breaking is linked to the global fader so the more boxes you input the better"
+    },
+    {
+      "title": "Cons",
+      "body": "- Slightly laggy client side\n- 6 idle carts\n- Uses entities\n- Directional due to box loader\n- Each box needs at least 4 items"
+    }
+  ],
+  "credits": "",
+  "category": {
+    "id": "1467135205193154610",
+    "name": "peripherals"
+  },
+  "tags": [
+    {
+      "id": "1467147141938937867",
+      "name": "Furnace Array"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": "383474409270149121",
+      "name": "Crispy Cade"
+    }
+  ],
+  "relations": [],
+  "links": [],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "Crispy_Cade_144_Furnace_Array_v1.7.png",
+      "size": 4974480,
+      "sha256": "41c8f910c5352418f2b1726dc9bf306950b8e41406b1d2305d5b495c8ed9bbb9",
+      "meta": null,
+      "path": "images/Crispy_Cade_144_Furnace_Array_v1.7.png"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "Crispy_Cade_144_Furnace_Array_v1.7.litematic",
+      "size": 11618,
+      "sha256": "b672e7aab3fe5648553db777e66dfaf2c39dea17f67cbfaf761f9e6cfcc71b57",
+      "meta": null,
+      "path": "schematics/Crispy_Cade_144_Furnace_Array_v1.7.litematic"
+    }
+  ],
+  "images": [
+    "images/Crispy_Cade_144_Furnace_Array_v1.7.png"
+  ],
+  "extras": [],
+  "revision": 2,
+  "archivedAt": "2026-10-26T09:27:11.179Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584533064745226261"
+  }
+}
