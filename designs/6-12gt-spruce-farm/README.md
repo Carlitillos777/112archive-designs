@@ -2,7 +2,7 @@
 
 **Category:** tree-farms  
 **Tags:** Spruce, 2x2, Wither  
-**Authors:** [1uu1](discord://-/users/418135861956444170)  
+**Authors:** 1uu1  
 **Archived:** 2026-02-24 (revision 5)
 
 ![12gt Spruce Farm](images/image.png)
