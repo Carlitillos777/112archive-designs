@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": 14,
+  "slug": "bullet-carpet",
+  "title": "Bullet Carpet",
+  "description": "",
+  "sections": [
+    {
+      "title": "Bullet changes",
+      "body": "```\n/carpet updateTabEveryGametick\n/carpet alwaysSetPlayerIntoSurvival\n/carpet commandEnderchest\n/carpet commandInventory(coded by slowik)\n/carpet scoreboardStats\n/carpet blockStateSyncing\n/carpet extremeBehaviours\n/carpet prometheusExtension\n```"
+    },
+    {
+      "title": "Vales changes",
+      "body": "```\n/carpet doorCheckOptimization\n/carpet ironFarmAABBOptimization\n/carpet ironGolemsSwim \n/carpet villagerQueue\n/carpet villagerQueueLength \n/carpet villagerTickingRate  \n/carpet villagersRandomStart\n/carpet doorDeregistrationTime \n/log villagerPos\n/log villages <dynamic|overworld|nether|end>\n/log golems \n/log counter all \n/log portalCaching uncaching \n/log pathfinding\nfixed NullPointerException with /log\nreadded time and total to /counter\nfixed /log items not tracking items that change dimensions\nAdded /ticktimes <start|stop> [filename]\n```"
+    }
+  ],
+  "credits": "",
+  "category": {
+    "id": "1467138508069273667",
+    "name": "mods-and-resource-packs"
+  },
+  "tags": [
+    {
+      "id": "1467149281734426654",
+      "name": "Mod"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": "268787329924071425",
+      "name": "Dioswilson"
+    },
+    {
+      "discordId": "287730113234075649",
+      "name": "Vales"
+    }
+  ],
+  "relations": [],
+  "links": [
+    {
+      "kind": "other",
+      "url": "https://github.com/Dioswilson/Bullet-carpet",
+      "title": ""
+    }
+  ],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "unknown.png",
+      "size": 692189,
+      "sha256": "a1b4ea48ef93a904eb1ebe2d9fa2627401790d63ce3b02ce3474395fc6ae01c1",
+      "meta": null,
+      "path": "images/unknown.png"
+    }
+  ],
+  "images": [
+    "images/unknown.png"
+  ],
+  "extras": [],
+  "revision": 2,
+  "archivedAt": "2026-03-04T16:08:28.780Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584531324457320489"
+  }
+}
