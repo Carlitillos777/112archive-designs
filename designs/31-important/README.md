@@ -2,8 +2,7 @@
 
 **Category:** terraforming  
 **Tags:** World Eater, Quarry, Trencher, Tunnel Bore  
-**Authors:** Crispy Cade  
-**Archived:** 2026-06-07 (revision 1)
+**Archived:** 2026-06-07 (revision 2)
 
 Unless labeled, machines using tnt dupers may not work at extreme distances from 0,0 due to floating point errors. Use any world eaters, trenchers, tunnel bores etc at your own risk. Floppy's TnT grid is 100% safe though
 
