@@ -10,6 +10,16 @@
     "updatedAt": "2026-12-18T12:07:55.563Z"
   },
   {
+    "id": 4,
+    "slug": "the-safe-bore-2-0",
+    "title": "The Safe Bore 2.0",
+    "category": "terraforming",
+    "tags": [
+      "Tunnel Bore"
+    ],
+    "updatedAt": "2026-12-18T12:27:37.040Z"
+  },
+  {
     "id": 45,
     "slug": "1728-furnace-array",
     "title": "1728 Furnace Array",
