@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": 6,
+  "slug": "12gt-spruce-farm",
+  "title": "12gt Spruce Farm",
+  "description": "",
+  "sections": [
+    {
+      "title": "Rates",
+      "body": "- 1gt/Clickler Planting: Spruce Logs 464k/h\n - 4gt Plating: Spruce Logs 347k/h"
+    },
+    {
+      "title": "Performance",
+      "body": "Test Environment: i9 9900k\n - 1gt/Clickler Planting: ~15 mspt\n - 4gt Plating: ~11.5 mspt"
+    },
+    {
+      "title": "Cons",
+      "body": "- Farm is Directional"
+    }
+  ],
+  "credits": "[FloppyDonkey](discord://-/users/164989359148367873): DPE Layout",
+  "category": {
+    "id": "1467131962740179117",
+    "name": "tree-farms"
+  },
+  "tags": [
+    {
+      "id": "1467144108714754149",
+      "name": "Spruce"
+    },
+    {
+      "id": "1467144318639804570",
+      "name": "2x2"
+    },
+    {
+      "id": "1467144362524938343",
+      "name": "Wither"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": null,
+      "name": "[1uu1](discord://-/users/418135861956444170)"
+    }
+  ],
+  "relations": [],
+  "links": [
+    {
+      "kind": "other",
+      "url": "https://drive.google.com/file/d/1w7ubao0n0RrhAW2YbGjXu4jBJEGrf5Ab/view?usp=sharing",
+      "title": "Original World Download"
+    }
+  ],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 762799,
+      "sha256": "85627d7e0e9a620ef35ce5b2bea81b818dd9a9e6a900fed36a2c182b8e3f05bf",
+      "meta": null,
+      "path": "images/image.png"
+    },
+    {
+      "kind": "world",
+      "label": "",
+      "filename": "12gt 2x2 spruce farm (1_12).zip",
+      "size": 341492,
+      "sha256": "12d3f0f4eea26b97eec9a65e8378cc7f88c759ce19f334f71e8b20c5038570ee",
+      "meta": null,
+      "path": "worlds/12gt 2x2 spruce farm (1_12).zip"
+    }
+  ],
+  "images": [
+    "images/image.png"
+  ],
+  "extras": [],
+  "revision": 5,
+  "archivedAt": "2026-02-24T15:55:24.160Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584530743185637456"
+  }
+}
