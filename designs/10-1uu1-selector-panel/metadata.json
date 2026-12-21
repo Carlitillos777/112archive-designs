@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": 10,
+  "slug": "1uu1-selector-panel",
+  "title": "1uu1 Selector Panel",
+  "description": "- 15x6 Selector Panel\n - Simple ROM Output in the back\n - Reset Button Included",
+  "sections": [],
+  "credits": "A1306: Trapdoor GUI Inspiration",
+  "category": {
+    "id": "1467135205193154610",
+    "name": "peripherals"
+  },
+  "tags": [
+    {
+      "id": "1475888736142229646",
+      "name": "Selector Panel"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": null,
+      "name": "[1uu1](discord://-/users/418135861956444170)"
+    }
+  ],
+  "relations": [],
+  "links": [
+    {
+      "kind": "other",
+      "url": "https://drive.google.com/file/d/1RVYbyKPw22k5Tbor_JZHz28feXGWwHF0/view?usp=sharing",
+      "title": "Original World Download Link"
+    }
+  ],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 570390,
+      "sha256": "a08c89258d9fc59118be625e9819f5b5e2dad8d4f308c93c97f6550e296777e8",
+      "meta": null,
+      "path": "images/image.png"
+    },
+    {
+      "kind": "world",
+      "label": "",
+      "filename": "6x15 selector panel (1_12).zip",
+      "size": 221695,
+      "sha256": "1e0728800ae60e90d6ffedac8ac94cf980c1c55b235d87cd5a22490a6e750d46",
+      "meta": null,
+      "path": "worlds/6x15 selector panel (1_12).zip"
+    }
+  ],
+  "images": [
+    "images/image.png"
+  ],
+  "extras": [],
+  "revision": 2,
+  "archivedAt": "2026-02-24T16:15:28.145Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584531060266635304"
+  }
+}

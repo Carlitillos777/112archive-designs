@@ -76,6 +76,16 @@
     "updatedAt": "2026-12-20T17:10:44.600Z"
   },
   {
+    "id": 10,
+    "slug": "1uu1-selector-panel",
+    "title": "1uu1 Selector Panel",
+    "category": "peripherals",
+    "tags": [
+      "Selector Panel"
+    ],
+    "updatedAt": "2026-12-21T10:21:36.742Z"
+  },
+  {
     "id": 45,
     "slug": "1728-furnace-array",
     "title": "1728 Furnace Array",
