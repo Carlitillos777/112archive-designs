@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "id": 28,
+  "slug": "50-furnace-array",
+  "title": "50 Furnace Array",
+  "description": "",
+  "sections": [
+    {
+      "title": "Features",
+      "body": "- Entityless\n- Precision\n- Equal fuel distribution"
+    },
+    {
+      "title": "Notes",
+      "body": "- Needs to be fully prefilled before use\n- Only works with coal or charcoal\n- Does not have shulker box input"
+    }
+  ],
+  "credits": "",
+  "category": {
+    "id": "1467135205193154610",
+    "name": "peripherals"
+  },
+  "tags": [
+    {
+      "id": "1467147141938937867",
+      "name": "Furnace Array"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": "164989359148367873",
+      "name": "Floppydonkey"
+    }
+  ],
+  "relations": [],
+  "links": [],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 2286265,
+      "sha256": "d5305e43452742433ad2ecee263b05a8e4570d491328b909d15ffb539ec8de78",
+      "meta": null,
+      "path": "images/image.png"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "50_Furnace_Array_by_Floppydonkey.litematic",
+      "size": 5996,
+      "sha256": "d3ea2537e000ec3acaf148cc307306fe4c35cd59f4b9cf8f7d3f5e97f45ffa25",
+      "meta": null,
+      "path": "schematics/50_Furnace_Array_by_Floppydonkey.litematic"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "Floppy_50_Furnace_Array_w_fuel_light_wiring.litematic",
+      "size": 5725,
+      "sha256": "c852e390ba0a160eaaf3218de0fd620330ca1f4a2992f130899dff1d726536f3",
+      "meta": null,
+      "path": "schematics/Floppy_50_Furnace_Array_w_fuel_light_wiring.litematic"
+    }
+  ],
+  "images": [
+    "images/image.png"
+  ],
+  "extras": [],
+  "revision": 1,
+  "archivedAt": "2026-05-27T00:25:51.201Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584532508589170708"
+  }
+}
