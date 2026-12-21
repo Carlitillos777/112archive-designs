@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "id": 30,
+  "slug": "14-8-skull-min-wither-skeleton-farm",
+  "title": "14.8 Skull/min Wither Skeleton Farm",
+  "description": "",
+  "sections": [
+    {
+      "title": "Designed by",
+      "body": "Fastest single dim wiske farm that removes them from the mobcap using pumpkins and filters out blaze and pigmen by pushing them out of the despawn sphere.\n\nCollection is a task left to the builder. For filters possible placement, see Figure 1\n\nFor alignment just make sure the top platform has a one block gap between it and the top of the bounding box"
+    },
+    {
+      "title": "NOTES",
+      "body": "- Requires a reasonable amount of bedrock breaking\n- Try to choose a fortress that has a higher Y value as the farm is relatively tall\n- Showcase Video: https://youtu.be/AMW4GT5AH1k"
+    }
+  ],
+  "credits": "",
+  "category": {
+    "id": "1467131654219894878",
+    "name": "mob-farms"
+  },
+  "tags": [
+    {
+      "id": "1467143846331809857",
+      "name": "Hostile"
+    },
+    {
+      "id": "1467143908256649327",
+      "name": "Single Dim"
+    },
+    {
+      "id": "1467143997419159623",
+      "name": "Single Mobcap"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": null,
+      "name": "TT"
+    },
+    {
+      "discordId": "364622127648735233",
+      "name": "LittleMouseE"
+    }
+  ],
+  "relations": [],
+  "links": [
+    {
+      "kind": "video",
+      "url": "https://youtu.be/AMW4GT5AH1k",
+      "title": ""
+    }
+  ],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 7424764,
+      "sha256": "709a46ac7eb32709e1c864e3ab7031131354bbd5b0f29cb3a27d1039d11024d2",
+      "meta": null,
+      "path": "images/image.png"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 951730,
+      "sha256": "49b92d15eef4b84755fa7ebf6f7452c5fe5aaf4d81cd0f49ac99c9af446106b6",
+      "meta": null,
+      "path": "images/1_image.png"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "14.8_Skull-min_Wither_Skeleton_Farm_by_TT.litematic",
+      "size": 133313,
+      "sha256": "ed59af42fdceab9d4d48726bf6fa08dea0c477a6cb4756e16e9fa696ccdbd445",
+      "meta": null,
+      "path": "schematics/14.8_Skull-min_Wither_Skeleton_Farm_by_TT.litematic"
+    }
+  ],
+  "images": [
+    "images/image.png"
+  ],
+  "extras": [
+    {
+      "title": "Figure 1",
+      "body": "",
+      "images": [
+        "images/1_image.png"
+      ]
+    }
+  ],
+  "revision": 2,
+  "archivedAt": "2026-06-01T23:19:40.953Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584532598472843344"
+  }
+}
