@@ -2,7 +2,7 @@
 
 **Category:** box-displays  
 **Tags:** Top Display  
-**Authors:** [Ragdoll Willy](discord://-/users/460316892976906261)  
+**Authors:** Ragdoll Willy  
 **Archived:** 2026-02-12 (revision 1)
 
 ![Small Slider Top Display](images/image.png)
