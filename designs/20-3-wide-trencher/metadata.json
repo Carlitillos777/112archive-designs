@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": 20,
+  "slug": "3-wide-trencher",
+  "title": "3 Wide Trencher",
+  "description": "3 Wide Trencher",
+  "sections": [
+    {
+      "title": "How to use",
+      "body": "- Fence gate is the on/off\n- Don't turn off while moving forward\n- Requires 2x3\n- Remove immovables within trench area"
+    }
+  ],
+  "credits": "Duper By [M4B](discord://-/users/1178967523341910029)",
+  "category": {
+    "id": "1467133891373432832",
+    "name": "terraforming"
+  },
+  "tags": [
+    {
+      "id": "1467145559117664420",
+      "name": "Trencher"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": "342981700189552653",
+      "name": "voiding"
+    }
+  ],
+  "relations": [],
+  "links": [],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 995820,
+      "sha256": "44811562b671be41d9e555240d5553a14b5a6ecff34c4d8bdf8dcec25b5111fd",
+      "meta": null,
+      "path": "images/image.png"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "3wide_trencher_1.121.litematic",
+      "size": 1991,
+      "sha256": "3486b963cd604dda7dea5401c2f35ca59f0360f4492a26f3d2f4b300314c3bd5",
+      "meta": null,
+      "path": "schematics/3wide_trencher_1.121.litematic"
+    }
+  ],
+  "images": [
+    "images/image.png"
+  ],
+  "extras": [],
+  "revision": 3,
+  "archivedAt": "2026-04-04T17:47:08.679Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584531867183616061"
+  }
+}
