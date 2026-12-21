@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": 41,
+  "slug": "108k-gravity-block-duper",
+  "title": "108k Gravity Block Duper",
+  "description": "108k gravity block duper that doesn't use entities or dust for 1.12.2\n\n**Credits**\n\n**Features**\n- Dustless\n- Open portal\n- Very lag friendly\n\n**Versions**\n- 1.12.2 \n\nPing Hatred for any problems",
+  "sections": [],
+  "credits": "- Based off of the [justluke](discord://-/users/700511207425310781)  design with no entities\n- Ilmango for layout and original duper",
+  "category": {
+    "id": "1467132273731305675",
+    "name": "dupers"
+  },
+  "tags": [
+    {
+      "id": "1467145076936544256",
+      "name": "Gravity"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": "451505385501884416",
+      "name": "Hatred"
+    }
+  ],
+  "relations": [],
+  "links": [],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 264610,
+      "sha256": "61d39639a0bdc8b53e334fc6dc55aaff3a0b9ebdbdd8eb66a96e109c1e6dc5fd",
+      "meta": null,
+      "path": "images/image.png"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "108k_Gravity_Block_Duper.litematic",
+      "size": 1231,
+      "sha256": "995f9f82b9ae91a13fff79471b6807d752630b39cb86dfb1a4d1d2100fa976b0",
+      "meta": null,
+      "path": "schematics/108k_Gravity_Block_Duper.litematic"
+    }
+  ],
+  "images": [
+    "images/image.png"
+  ],
+  "extras": [],
+  "revision": 3,
+  "archivedAt": "2026-10-28T01:26:17.070Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584533508745990186"
+  }
+}
