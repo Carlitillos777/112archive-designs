@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "id": 46,
+  "slug": "hex-encoded-7-item-unstackable-sorter",
+  "title": "Hex Encoded 7 Item Unstackable Sorter",
+  "description": "Included is both a barebones sorter and one with a callable ui that has basic locking and empty box input.\n\n**Requires input stabilization**",
+  "sections": [
+    {
+      "title": "Notes",
+      "body": "- Cart sorter buffers 3 carts due to a rewire to make the system more compact\n- Items from split carts are currently burnt but if you want to keep them turn the dropper 90 degrees\n- Box display has first box placement but buffers 3 boxes per display"
+    }
+  ],
+  "credits": "- Unstackable Sorter: [PyraLeft](discord://-/users/368637560932794368) and [CommandLeo](discord://-/users/381396930212921355)\n- Hex Encoded UI: [skyzy](discord://-/users/727730797049806898) [Kizu](discord://-/users/496255535549775872) , Slice by [AugmentMendo](discord://-/users/1238721489260253219), redcoder by [Rt5H3](discord://-/users/707180327373897728) \n - 1.12 Modifications of the Encoded UI: [Carlitos777](discord://-/users/469256772440293417)",
+  "category": {
+    "id": "1467134653642051668",
+    "name": "sorting-tech"
+  },
+  "tags": [
+    {
+      "id": "1467136383738187787",
+      "name": "Unstackable Sorting"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": "383474409270149121",
+      "name": "Crispy Cade"
+    }
+  ],
+  "relations": [],
+  "links": [],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "20gt_7_Item_Unstackable_Sorter2.png",
+      "size": 1992193,
+      "sha256": "5f06fb635110012030e50ddad2e5f36ec00390680198cb380fd5312a70b64894",
+      "meta": null,
+      "path": "images/20gt_7_Item_Unstackable_Sorter2.png"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "20gt_7_Item_Unstackable_Sorter_Callable_UI.png",
+      "size": 2415657,
+      "sha256": "643fa0de8285ebe169541e3118ee264db6ddc6d66b704c5a118dcac7fe585362",
+      "meta": null,
+      "path": "images/20gt_7_Item_Unstackable_Sorter_Callable_UI.png"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "20gt_7_Item_Unstackable_Sorter.litematic",
+      "size": 3034,
+      "sha256": "a6952a11c5f7b27f016f8cc3cc6141c76b56c9f4880d6a9d3b62b108ea5c950b",
+      "meta": null,
+      "path": "schematics/20gt_7_Item_Unstackable_Sorter.litematic"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "20gt_7_Item_Unstackable_Sorter_Callable_UI.litematic",
+      "size": 7311,
+      "sha256": "b07f91bc1a25ccecfca8291ff38723b5230aceca03c3de7a0a416e98f49f4300",
+      "meta": null,
+      "path": "schematics/20gt_7_Item_Unstackable_Sorter_Callable_UI.litematic"
+    }
+  ],
+  "images": [
+    "images/20gt_7_Item_Unstackable_Sorter2.png",
+    "images/20gt_7_Item_Unstackable_Sorter_Callable_UI.png"
+  ],
+  "extras": [],
+  "revision": 3,
+  "archivedAt": "2026-12-04T08:45:15.570Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584533811830718526"
+  }
+}
