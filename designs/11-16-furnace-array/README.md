@@ -2,7 +2,7 @@
 
 **Category:** peripherals  
 **Tags:** Furnace Array  
-**Authors:** [Robot](discord://-/users/459948835205283861)  
+**Authors:** Robot  
 **Archived:** 2026-02-26 (revision 2)
 
 ![16 Furnace Array](images/image.png)
