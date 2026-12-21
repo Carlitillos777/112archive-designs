@@ -2,7 +2,7 @@
 
 **Category:** tree-farms  
 **Tags:** Wither, Fungus  
-**Authors:** [1uu1](discord://-/users/418135861956444170)  
+**Authors:** 1uu1  
 **Archived:** 2026-02-24 (revision 3)
 
 ![4gt Red Mushroom Farm](images/image.png)
