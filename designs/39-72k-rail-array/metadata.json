@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": 39,
+  "slug": "72k-rail-array",
+  "title": "72k Rail Array",
+  "description": "",
+  "sections": [],
+  "credits": "",
+  "category": {
+    "id": "1467132273731305675",
+    "name": "dupers"
+  },
+  "tags": [
+    {
+      "id": "1467144973466996736",
+      "name": "Rail"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": "383474409270149121",
+      "name": "Crispy Cade"
+    }
+  ],
+  "relations": [],
+  "links": [],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "72k_Rail_Duper.png",
+      "size": 1519411,
+      "sha256": "745dd3f11aebad5eba7c77fa68db1c6131a91472edeb31afa9b801634e3e52cf",
+      "meta": null,
+      "path": "images/72k_Rail_Duper.png"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "72k_Rail_Duper.litematic",
+      "size": 515,
+      "sha256": "5a8bc486c24bc8040cc2a973c0be48352e3b91dc938273707ee0c2d9cc40749f",
+      "meta": null,
+      "path": "schematics/72k_Rail_Duper.litematic"
+    }
+  ],
+  "images": [
+    "images/72k_Rail_Duper.png"
+  ],
+  "extras": [],
+  "revision": 1,
+  "archivedAt": "2026-10-27T07:32:36.538Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584533287693713438"
+  }
+}
