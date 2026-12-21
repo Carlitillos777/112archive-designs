@@ -3,7 +3,7 @@
 **Category:** peripherals  
 **Tags:** Furnace Array  
 **Authors:** Crispy Cade  
-**Archived:** 2026-12-02 (revision 5)
+**Archived:** 2026-12-02 (revision 6)
 
 ![1728 Furnace Array](images/image.png)
 
@@ -48,6 +48,7 @@
 ## Images
 
 ![](images/image%20(4).webp)
+![](images/1728_Barebones_carpet_duping_v1.webp)
 
 [Discussion on Discord](https://discord.com/channels/1466834341559795829/1584530394101973073)
 

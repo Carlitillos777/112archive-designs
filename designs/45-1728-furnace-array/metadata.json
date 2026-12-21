@@ -57,6 +57,15 @@
       "path": "images/image (4).webp"
     },
     {
+      "kind": "image",
+      "label": "",
+      "filename": "1728_Barebones_carpet_duping_v1.webp",
+      "size": 430116,
+      "sha256": "46f3ac67418172a023d40893bc5ff03624dfe9ce00c64181075d10db8f573c98",
+      "meta": null,
+      "path": "images/1728_Barebones_carpet_duping_v1.webp"
+    },
+    {
       "kind": "schematic",
       "label": "",
       "filename": "1728_Protected_Input_v1.litematic",
@@ -95,10 +104,11 @@
   ],
   "images": [
     "images/image.png",
-    "images/image (4).webp"
+    "images/image (4).webp",
+    "images/1728_Barebones_carpet_duping_v1.webp"
   ],
   "extras": [],
-  "revision": 5,
+  "revision": 6,
   "archivedAt": "2026-12-02T12:43:58.579Z",
   "discord": {
     "submissionThread": null,
