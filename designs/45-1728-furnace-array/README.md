@@ -2,17 +2,18 @@
 
 **Category:** peripherals  
 **Tags:** Furnace Array  
-**Authors:** [Crispy Cade](discord://-/users/383474409270149121)  
-**Archived:** 2026-12-02 (revision 3)
+**Authors:** Crispy Cade  
+**Archived:** 2026-12-02 (revision 5)
 
 ![1728 Furnace Array](images/image.png)
 
 ** DO NOT ROTATE, MIRROR OR UNLOAD WHILE RUNNING**
 
-## Included are 2 designs
+## Included are 3 designs
 
 - Fully Protected Input contains an array with a fully decked out ui (fuel level and output meters, status lights, control panel) , isBox + isFull checks for both smeltables and fuel, as well as a pause feature
 - Barebones contains an array with only a basic ui, minimal protection and no pause feature
+- Barebones (Carpet duping) contains an array with only a basic ui, minimal protection, no pause feature and replaces the fuel system with an array of carpet dupers
 
 ## Features
 

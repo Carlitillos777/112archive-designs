@@ -6,8 +6,8 @@
   "description": "** DO NOT ROTATE, MIRROR OR UNLOAD WHILE RUNNING**",
   "sections": [
     {
-      "title": "Included are 2 designs",
-      "body": "- Fully Protected Input contains an array with a fully decked out ui (fuel level and output meters, status lights, control panel) , isBox + isFull checks for both smeltables and fuel, as well as a pause feature\n- Barebones contains an array with only a basic ui, minimal protection and no pause feature"
+      "title": "Included are 3 designs",
+      "body": "- Fully Protected Input contains an array with a fully decked out ui (fuel level and output meters, status lights, control panel) , isBox + isFull checks for both smeltables and fuel, as well as a pause feature\n- Barebones contains an array with only a basic ui, minimal protection and no pause feature\n- Barebones (Carpet duping) contains an array with only a basic ui, minimal protection, no pause feature and replaces the fuel system with an array of carpet dupers"
     },
     {
       "title": "Features",
@@ -31,8 +31,8 @@
   ],
   "authors": [
     {
-      "discordId": null,
-      "name": "[Crispy Cade](discord://-/users/383474409270149121)"
+      "discordId": "383474409270149121",
+      "name": "Crispy Cade"
     }
   ],
   "relations": [],
@@ -98,7 +98,7 @@
     "images/image (4).webp"
   ],
   "extras": [],
-  "revision": 3,
+  "revision": 5,
   "archivedAt": "2026-12-02T12:43:58.579Z",
   "discord": {
     "submissionThread": null,
