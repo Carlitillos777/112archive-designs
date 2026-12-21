@@ -2,7 +2,7 @@
 
 **Category:** mob-farms  
 **Tags:** Hostile, Single Dim, Single Mobcap, Multi Mobcap  
-**Authors:** [1uu1](discord://-/users/418135861956444170)  
+**Authors:** 1uu1  
 **Archived:** 2026-02-24 (revision 2)
 
 ![1uu1 Ghast Farm](images/image.png)
