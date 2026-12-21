@@ -297,19 +297,6 @@
     "updatedAt": "2026-12-21T10:52:02.471Z"
   },
   {
-    "id": 31,
-    "slug": "important",
-    "title": "IMPORTANT",
-    "category": "terraforming",
-    "tags": [
-      "World Eater",
-      "Quarry",
-      "Trencher",
-      "Tunnel Bore"
-    ],
-    "updatedAt": "2026-12-21T11:54:10.010Z"
-  },
-  {
     "id": 32,
     "slug": "8-skulls-min-fortress-farm",
     "title": "8 Skulls/min Fortress Farm",
