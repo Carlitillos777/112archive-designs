@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "id": 15,
+  "slug": "global-reset-variable-loader",
+  "title": "Global Reset Variable Loader",
+  "description": "",
+  "sections": [
+    {
+      "title": "Uses",
+      "body": "- Loads items into shulker boxes using variable filters. Slices are unmapped globally when input is stopped. Useful for concrete duper output, where different item types can be outputted."
+    },
+    {
+      "title": "Features",
+      "body": "- Uses fullspeed loaders to avoid hoppers backing up.\n- Starts burning items when it runs out of empty boxes, preventing the loaders from breaking.\n- Waterstream output.\n- Loader is 2wt, but staggered such that there is 1 box per slice and it's effectively 1wt."
+    },
+    {
+      "title": "Note",
+      "body": "When tiling, only add the redstone dust that is subtracting from the loader's comparator every other 2wt slice. See thread for image showing this."
+    }
+  ],
+  "credits": "Modified by [Crispy Cade](discord://-/users/383474409270149121) to work in 1.12",
+  "category": {
+    "id": "1467134653642051668",
+    "name": "sorting-tech"
+  },
+  "tags": [
+    {
+      "id": "1467136341887418443",
+      "name": "Variable Sorting"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": "298337622869147648",
+      "name": "HEIlZMaker"
+    }
+  ],
+  "relations": [],
+  "links": [],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 1657252,
+      "sha256": "36df209a8874f2913f8076fde560f01bba61674cdf3db1e35004c71ad67ecd65",
+      "meta": null,
+      "path": "images/image.png"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 1782410,
+      "sha256": "b74f04d36a67948dcf8266cdf24a434dc3a83776049b6e3a96aab1fc2d4c1f3f",
+      "meta": null,
+      "path": "images/1_image.png"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 63985,
+      "sha256": "7f8d18cda5ac3767295491f10efa9e565419ed6aff5b9658e739399801ac8c0b",
+      "meta": null,
+      "path": "images/2_image.png"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 415449,
+      "sha256": "79cd13c309de1d420b81e05be7b5b5331630b43e6bba8e9c24e9b9cdc8047bb0",
+      "meta": null,
+      "path": "images/3_image.png"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 3327,
+      "sha256": "747d74ff2dfaec62a9884daf7b46deab2a44d38db8e8ec6552e8f089dcd33c49",
+      "meta": null,
+      "path": "images/4_image.png"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "1.12_Var_Loader_Array.litematic",
+      "size": 3534,
+      "sha256": "e3e13a2655f6e4ed534dd60fc0c6fea08b48dfb56e4a6bee41080ca0b5922111",
+      "meta": null,
+      "path": "schematics/1.12_Var_Loader_Array.litematic"
+    },
+    {
+      "kind": "schematic",
+      "label": "Tiling Schem",
+      "filename": "1.12_Var_Loader_Array_Tile.litematic",
+      "size": 1869,
+      "sha256": "a2eca6107dc84dabf8039bc257559c26d20a1c391d1d2237779417bdd52ac017",
+      "meta": null,
+      "path": "schematics/1.12_Var_Loader_Array_Tile.litematic"
+    }
+  ],
+  "images": [
+    "images/image.png",
+    "images/1_image.png",
+    "images/2_image.png",
+    "images/3_image.png",
+    "images/4_image.png"
+  ],
+  "extras": [],
+  "revision": 2,
+  "archivedAt": "2026-03-12T19:17:04.606Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584531491357196398"
+  }
+}
