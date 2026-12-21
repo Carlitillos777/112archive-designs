@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": 12,
+  "slug": "xekr-redstone-display-with-blockstates",
+  "title": "XeKr redstone display with blockstates",
+  "description": "XeKr Redstone Display Resource Pack for 1.12 with Blockstates",
+  "sections": [
+    {
+      "title": "Carpet rule in",
+      "body": "https://discord.com/channels/1466834341559795829/1478786217536651389"
+    }
+  ],
+  "credits": "XeKr: Original Resource Pack",
+  "category": {
+    "id": "1467138508069273667",
+    "name": "mods-and-resource-packs"
+  },
+  "tags": [
+    {
+      "id": "1467149334310289431",
+      "name": "Texture Pack"
+    },
+    {
+      "id": "1467149441487077477",
+      "name": "Resource Pack"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": "505571705490767892",
+      "name": "yuba"
+    }
+  ],
+  "relations": [],
+  "links": [],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "636820959264388721.png",
+      "size": 8846,
+      "sha256": "b798e18c25f7c1327e1887926c16204765f37d964b2dc7f6658661790cab8d44",
+      "meta": null,
+      "path": "images/636820959264388721.png"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 130589,
+      "sha256": "59c16a711e8ba9bcf8731211cb570aac43d881c900b91b3e6f2363ed19256e09",
+      "meta": null,
+      "path": "images/image.png"
+    },
+    {
+      "kind": "world",
+      "label": "",
+      "filename": "xekr__blockStateSync_1.12.zip",
+      "size": 458220,
+      "sha256": "4de824045c1185dd64238cbce0d4d7444077992a5a06aae1a0e7bad8501b300e",
+      "meta": null,
+      "path": "worlds/xekr__blockStateSync_1.12.zip"
+    }
+  ],
+  "images": [
+    "images/636820959264388721.png",
+    "images/image.png"
+  ],
+  "extras": [],
+  "revision": 2,
+  "archivedAt": "2026-03-03T02:52:21.966Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584531248464920607"
+  }
+}
