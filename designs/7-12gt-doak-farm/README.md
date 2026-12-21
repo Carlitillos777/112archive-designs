@@ -2,7 +2,7 @@
 
 **Category:** tree-farms  
 **Tags:** Doak  
-**Authors:** [1uu1](discord://-/users/418135861956444170)  
+**Authors:** 1uu1  
 **Archived:** 2026-02-24 (revision 3)
 
 ![12gt Doak Farm](images/image.png)
