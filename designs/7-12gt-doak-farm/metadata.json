@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": 7,
+  "slug": "12gt-doak-farm",
+  "title": "12gt Doak Farm",
+  "description": "",
+  "sections": [
+    {
+      "title": "Rates",
+      "body": "4gt Planting:\n- Dark Oak Wood: 122790/h\n- Dark Oak Sapling: 501/h\n- Apple: 1761/h\n- Bonemeal Consumption: 74.2k/h\n\n1gt/Clicker Planting\n- Dark Oak Wood: 163903/h\n- Dark Oak Sapling: 895/h\n- Apple: 2378/h\n- Bonemeal Consumption: 94.3k/h"
+    },
+    {
+      "title": "Performance",
+      "body": "Test Environment: i9 9900k\n- 4gt Planting: 4.7mspt\n -1gt/Clicker Planting: 6.2mspt"
+    },
+    {
+      "title": "Cons",
+      "body": "- Farm is Directional"
+    }
+  ],
+  "credits": "Oreo: Leaf Crusher Inspiration\nAqua: Bottom Log Removal Layout",
+  "category": {
+    "id": "1467131962740179117",
+    "name": "tree-farms"
+  },
+  "tags": [
+    {
+      "id": "1467144185160274061",
+      "name": "Doak"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": null,
+      "name": "[1uu1](discord://-/users/418135861956444170)"
+    }
+  ],
+  "relations": [],
+  "links": [
+    {
+      "kind": "video",
+      "url": "https://drive.google.com/file/d/1mkYDwRgcLyMqnVq5zDxFo204wwH486De/view",
+      "title": "Original World Download"
+    }
+  ],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 773356,
+      "sha256": "a969f2dc9786c572552f1b884b1c4a7457c1a4ab398f60b749eb7828cbc703da",
+      "meta": null,
+      "path": "images/image.png"
+    },
+    {
+      "kind": "world",
+      "label": "",
+      "filename": "12gt Dark Oak v3.2.zip",
+      "size": 339112,
+      "sha256": "577d262ebecbe82af6d7c74c1fed77b6df70a626214ece6792cd1c76bfad90d2",
+      "meta": null,
+      "path": "worlds/12gt Dark Oak v3.2.zip"
+    }
+  ],
+  "images": [
+    "images/image.png"
+  ],
+  "extras": [],
+  "revision": 3,
+  "archivedAt": "2026-02-24T15:58:10.780Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584530787213250670"
+  }
+}

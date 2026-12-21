@@ -42,6 +42,16 @@
     "updatedAt": "2026-12-20T17:00:50.032Z"
   },
   {
+    "id": 7,
+    "slug": "12gt-doak-farm",
+    "title": "12gt Doak Farm",
+    "category": "tree-farms",
+    "tags": [
+      "Doak"
+    ],
+    "updatedAt": "2026-12-20T17:01:32.479Z"
+  },
+  {
     "id": 45,
     "slug": "1728-furnace-array",
     "title": "1728 Furnace Array",
