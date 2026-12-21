@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": 40,
+  "slug": "simple-mis",
+  "title": "Simple MiS",
+  "description": "Early game slot reservation style MiS designed to be the first proper storage for a single player world",
+  "sections": [
+    {
+      "title": "Notes",
+      "body": "See video by Christone\nhttps://www.youtube.com/watch?v=EXwj8hqgcg0"
+    }
+  ],
+  "credits": "",
+  "category": {
+    "id": "1467134245465096406",
+    "name": "full-systems"
+  },
+  "tags": [
+    {
+      "id": "1467136567847031011",
+      "name": "Small"
+    },
+    {
+      "id": "1467136732058353705",
+      "name": "Multi Item Sorting"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": "688456529338433611",
+      "name": "Christone"
+    }
+  ],
+  "relations": [],
+  "links": [
+    {
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=EXwj8hqgcg0",
+      "title": ""
+    }
+  ],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "Christone_Simple_MiS.png",
+      "size": 1076714,
+      "sha256": "6d872d46c44dae372bbc775dafe4e4ba98aee8e6434ea01087a6cadcd5b4425d",
+      "meta": null,
+      "path": "images/Christone_Simple_MiS.png"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "Christone_Simple_MiS1.png",
+      "size": 1651600,
+      "sha256": "ecb7ee6967c34bd23386f4b8044db0fc3131105f0751ea098c0387931df6d403",
+      "meta": null,
+      "path": "images/Christone_Simple_MiS1.png"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "Christone_Simple_MiS.litematic",
+      "size": 3374,
+      "sha256": "ed1763e03680a748bc9d6446279899eb6b2ba15652813a96d71b6708fc89d3aa",
+      "meta": null,
+      "path": "schematics/Christone_Simple_MiS.litematic"
+    }
+  ],
+  "images": [
+    "images/Christone_Simple_MiS.png",
+    "images/Christone_Simple_MiS1.png"
+  ],
+  "extras": [],
+  "revision": 2,
+  "archivedAt": "2026-10-27T09:13:20.883Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584533328432734269"
+  }
+}
