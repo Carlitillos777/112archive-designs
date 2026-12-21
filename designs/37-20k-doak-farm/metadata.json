@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": 37,
+  "slug": "20k-doak-farm",
+  "title": "20k Doak Farm",
+  "description": "",
+  "sections": [
+    {
+      "title": "How to use",
+      "body": "- Place saplings then activate the fence gate, wait for tnt to land on obsidian then bonemeal the saplings"
+    }
+  ],
+  "credits": "",
+  "category": {
+    "id": "1467131962740179117",
+    "name": "tree-farms"
+  },
+  "tags": [
+    {
+      "id": "1467144185160274061",
+      "name": "Doak"
+    },
+    {
+      "id": "1467144318639804570",
+      "name": "2x2"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": null,
+      "name": "Squilly"
+    }
+  ],
+  "relations": [],
+  "links": [],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "1.12_Simple_Doak_Farm.png",
+      "size": 658700,
+      "sha256": "61d393f00cc695868b62a3dd90438e88b43a86efe90aefd9381c2d973007931a",
+      "meta": null,
+      "path": "images/1.12_Simple_Doak_Farm.png"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "1.12_Simple_Doak_Farm.litematic",
+      "size": 1180,
+      "sha256": "32adbbbfa6d3f340d3de8a5d14b2fdb01212c895bfb0b760449ff091f14a5b28",
+      "meta": null,
+      "path": "schematics/1.12_Simple_Doak_Farm.litematic"
+    }
+  ],
+  "images": [
+    "images/1.12_Simple_Doak_Farm.png"
+  ],
+  "extras": [],
+  "revision": 2,
+  "archivedAt": "2026-10-26T23:23:08.440Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584533101852368938"
+  }
+}
