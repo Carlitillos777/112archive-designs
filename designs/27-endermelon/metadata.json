@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "id": 27,
+  "slug": "endermelon",
+  "title": "EnderMelon",
+  "description": "Pre-tiled 5x5 example schem included",
+  "sections": [],
+  "credits": "",
+  "category": {
+    "id": "1467132185168580894",
+    "name": "crop-farms"
+  },
+  "tags": [
+    {
+      "id": "1467144684768854068",
+      "name": "Melon"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": "379248217931644930",
+      "name": "Danie1"
+    },
+    {
+      "discordId": "807751209884319814",
+      "name": "Abh"
+    },
+    {
+      "discordId": "164989359148367873",
+      "name": "Floppydonkey"
+    },
+    {
+      "discordId": "410851474034130945",
+      "name": "Terra"
+    }
+  ],
+  "relations": [],
+  "links": [],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 2109144,
+      "sha256": "4f57ea62418aef5cd665f4ddc80350072c835c5bc8e7c574ada5c2017f45435a",
+      "meta": null,
+      "path": "images/image.png"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "EnderMelon_Tile.litematic",
+      "size": 2000,
+      "sha256": "92e0977c4cfa5fc6fd17a785c10456ae8914e8fbdb0298e9fc4f8ca385c9c7d0",
+      "meta": null,
+      "path": "schematics/EnderMelon_Tile.litematic"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "EnderMelon_5x5_.litematic",
+      "size": 16596,
+      "sha256": "6ae0dc5e220de364ada83f5abd2f1e6c37f2c344196c19697062ec0b17a1c240",
+      "meta": null,
+      "path": "schematics/EnderMelon_5x5_.litematic"
+    }
+  ],
+  "images": [
+    "images/image.png"
+  ],
+  "extras": [],
+  "revision": 2,
+  "archivedAt": "2026-05-27T00:01:58.745Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584532320579362876"
+  }
+}
