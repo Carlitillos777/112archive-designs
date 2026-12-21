@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": 13,
+  "slug": "6gt-update-suppressor",
+  "title": "6gt Update Suppressor",
+  "description": "- 6gt reset\n- Only update rails between the sign and the red concrete\n- Extend rail line between as needed",
+  "sections": [],
+  "credits": "",
+  "category": {
+    "id": "1467135440204075092",
+    "name": "helper-machines"
+  },
+  "tags": [
+    {
+      "id": "1478776886296313986",
+      "name": "Suppressor"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": "164989359148367873",
+      "name": "FloppyDonkey"
+    }
+  ],
+  "relations": [],
+  "links": [],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 1873685,
+      "sha256": "f8a2a6a152bbd91eaa38e58916773273a2585792aaa59b42139942d656bb4837",
+      "meta": null,
+      "path": "images/image.png"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "flopy_s_6gt_supressor.litematic",
+      "size": 1386,
+      "sha256": "67273bfebe750431420c1480adce6275ff94d2d36d4e7ba83cf6678c3a6492f0",
+      "meta": null,
+      "path": "schematics/flopy_s_6gt_supressor.litematic"
+    }
+  ],
+  "images": [
+    "images/image.png"
+  ],
+  "extras": [],
+  "revision": 2,
+  "archivedAt": "2026-03-04T15:35:16.935Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584531287404847186"
+  }
+}
