@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": 43,
+  "slug": "the-chunker",
+  "title": "The Chunker",
+  "description": "Super cheap 5x5 array of entityless slimeless dupers designed to bomb out just enough area for a simple slime farm.",
+  "sections": [
+    {
+      "title": "Notes",
+      "body": "- input is 100% spam-proof but for the smoothest walls it's recommended to time the tnt so each wave lands before exploding\n- For y-5 smooth floor place tnt at y-87"
+    }
+  ],
+  "credits": "",
+  "category": {
+    "id": "1467133891373432832",
+    "name": "terraforming"
+  },
+  "tags": [
+    {
+      "id": "1467145559117664420",
+      "name": "Trencher"
+    },
+    {
+      "id": "1473768822455537776",
+      "name": "Tunnel Bore"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": "383474409270149121",
+      "name": "Crispy Cade"
+    }
+  ],
+  "relations": [],
+  "links": [],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "The_Chunker.png",
+      "size": 2325282,
+      "sha256": "b5ee560061f0768d3d25e811e75043bc781579f9c17143f058aa3719d541aeba",
+      "meta": null,
+      "path": "images/The_Chunker.png"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "The_Chunker.litematic",
+      "size": 1083,
+      "sha256": "2c869ffabb3d9ef593d2696d742208c141f0a8fa38f39063ec21228dd822c604",
+      "meta": null,
+      "path": "schematics/The_Chunker.litematic"
+    }
+  ],
+  "images": [
+    "images/The_Chunker.png"
+  ],
+  "extras": [],
+  "revision": 2,
+  "archivedAt": "2026-10-28T12:01:00.288Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584533601360281772"
+  }
+}
