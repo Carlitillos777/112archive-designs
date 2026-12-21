@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": 38,
+  "slug": "144k-carpet-array",
+  "title": "144k Carpet Array",
+  "description": "",
+  "sections": [],
+  "credits": "",
+  "category": {
+    "id": "1467132273731305675",
+    "name": "dupers"
+  },
+  "tags": [
+    {
+      "id": "1467144942148255829",
+      "name": "Carpet"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": "383474409270149121",
+      "name": "Crispy Cade"
+    }
+  ],
+  "relations": [],
+  "links": [],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "144k_Carpet_Duper.png",
+      "size": 1480201,
+      "sha256": "c0c9ef5116d7252dd48ea39b6554c8bfb965892ca218c9e5091c3dc23b5df06a",
+      "meta": null,
+      "path": "images/144k_Carpet_Duper.png"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "144k_Carpet_Duper.litematic",
+      "size": 519,
+      "sha256": "a20bb41dd095ee0ad50e90cb407a00a03a1b5ed7b7f72976843b74e2b8b5e820",
+      "meta": null,
+      "path": "schematics/144k_Carpet_Duper.litematic"
+    }
+  ],
+  "images": [
+    "images/144k_Carpet_Duper.png"
+  ],
+  "extras": [],
+  "revision": 1,
+  "archivedAt": "2026-10-27T07:31:02.557Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584533250322337815"
+  }
+}
