@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": 8,
+  "slug": "4gt-red-mushroom-farm",
+  "title": "4gt Red Mushroom Farm",
+  "description": "",
+  "sections": [
+    {
+      "title": "Rates",
+      "body": "- 79k/h red mushroom (equivalent to 309k blocks/h)"
+    },
+    {
+      "title": "Performance",
+      "body": "- 9~10 mspt"
+    },
+    {
+      "title": "Cons",
+      "body": "- Farm is Directional"
+    }
+  ],
+  "credits": "- Layout Based on https://discord.com/channels/594920796867133446/594925328498032676/785500501423685673",
+  "category": {
+    "id": "1467131962740179117",
+    "name": "tree-farms"
+  },
+  "tags": [
+    {
+      "id": "1467144362524938343",
+      "name": "Wither"
+    },
+    {
+      "id": "1467144844702122262",
+      "name": "Fungus"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": null,
+      "name": "[1uu1](discord://-/users/418135861956444170)"
+    }
+  ],
+  "relations": [],
+  "links": [
+    {
+      "kind": "other",
+      "url": "https://drive.google.com/file/d/1DkvfVe8yGgMiGMkSeRB7WiKIGZ_uI5Ho/view?usp=sharing",
+      "title": "Original World Download"
+    }
+  ],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 608743,
+      "sha256": "4cb85bbb6df363ee272c7111994d70590a3d0e56ecdc0ea02dab8720ea463eef",
+      "meta": null,
+      "path": "images/image.png"
+    },
+    {
+      "kind": "world",
+      "label": "",
+      "filename": "4gt red mushroom farm (1.12).zip",
+      "size": 269359,
+      "sha256": "e4833bd7ea413dcac32cf75201d37308a01cf726278ede97286afa4cf707bc12",
+      "meta": null,
+      "path": "worlds/4gt red mushroom farm (1.12).zip"
+    }
+  ],
+  "images": [
+    "images/image.png"
+  ],
+  "extras": [],
+  "revision": 3,
+  "archivedAt": "2026-02-24T16:00:14.291Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584530832398221383"
+  }
+}

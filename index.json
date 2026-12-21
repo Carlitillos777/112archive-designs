@@ -52,6 +52,17 @@
     "updatedAt": "2026-12-20T17:01:32.479Z"
   },
   {
+    "id": 8,
+    "slug": "4gt-red-mushroom-farm",
+    "title": "4gt Red Mushroom Farm",
+    "category": "tree-farms",
+    "tags": [
+      "Wither",
+      "Fungus"
+    ],
+    "updatedAt": "2026-12-20T17:00:26.305Z"
+  },
+  {
     "id": 45,
     "slug": "1728-furnace-array",
     "title": "1728 Furnace Array",
