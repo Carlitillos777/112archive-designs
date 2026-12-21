@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "id": 23,
+  "slug": "j-mis",
+  "title": "J-MiS",
+  "description": "A compact MIS system using MIS 5.1 and hybrid box loaders, acting as bulk (97k capacity per bulk item, with overflow prot)",
+  "sections": [
+    {
+      "title": "Features",
+      "body": "- Input full boxes and loose items in the same place,\n- Compact system (31x35x29)\n- Included item layout which sorts all items\n- Runs at hopper speed, with a gap between item types to ensure stability of certain components\n- Includes feature to distribute boxes after building\n- Box loaders are callable, allowing all items to be accessible at any time\n- Overflow, empty box detection, and unstackable stripping\n- Pause feature, USE WELL BEFORE LOGGING OFF!!!"
+    },
+    {
+      "title": "Cons",
+      "body": "- No box sorting, all boxes input are unloaded, and if bulk, repacked into boxes.\n- Pause feature is rather slow.,\n- While all automatic systems are toggle-stateless, the box-call feature has a brief couple toggle-states for compactness"
+    }
+  ],
+  "credits": "Modifications by: [Crispy Cade](discord://-/users/383474409270149121)",
+  "category": {
+    "id": "1467134245465096406",
+    "name": "full-systems"
+  },
+  "tags": [
+    {
+      "id": "1467136678077399162",
+      "name": "Medium"
+    },
+    {
+      "id": "1467136732058353705",
+      "name": "Multi Item Sorting"
+    },
+    {
+      "id": "1467157673043693710",
+      "name": "Hybrid Hall"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": "577991168369885223",
+      "name": "J-Roi"
+    },
+    {
+      "discordId": "548676165020286994",
+      "name": "Moony"
+    },
+    {
+      "discordId": "335426949885329411",
+      "name": "SergyD"
+    }
+  ],
+  "relations": [],
+  "links": [],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 2638381,
+      "sha256": "de163731dc5fa4fd904f619ba66f3eb08cdf0edc35b714788819ffa6265d2d47",
+      "meta": null,
+      "path": "images/image.png"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 2691495,
+      "sha256": "1c9dee03260b94bb2c2edd5d93714b8dccf49da720873f487a015c39a93aff1d",
+      "meta": null,
+      "path": "images/1_image.png"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "1.12_J-MiS_v1.4.litematic",
+      "size": 33903,
+      "sha256": "0a255278e3f210a5bacf344208bd46d5d891b9249d2d19e79ed54286deebbfa9",
+      "meta": null,
+      "path": "schematics/1.12_J-MiS_v1.4.litematic"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "1.12_J-MiS_v1.4_pre_made_sets.litematic",
+      "size": 38602,
+      "sha256": "1c11999a64c3b61c2d4c6803aac3f3aeb240310edc01a85dbf44f69a85fdde8d",
+      "meta": null,
+      "path": "schematics/1.12_J-MiS_v1.4_pre_made_sets.litematic"
+    }
+  ],
+  "images": [
+    "images/image.png",
+    "images/1_image.png"
+  ],
+  "extras": [],
+  "revision": 2,
+  "archivedAt": "2026-04-18T07:09:58.429Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": null
+  }
+}
