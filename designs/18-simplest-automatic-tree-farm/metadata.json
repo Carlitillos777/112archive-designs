@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": 18,
+  "slug": "simplest-automatic-tree-farm",
+  "title": "Simplest Automatic Tree Farm",
+  "description": "Ilmango's simplest auto tree farm with the tnt duper swapped for one designed by Floppy Donkey and slab added for more consistent sapling placing\n\n\nAttached are images of how to align the hopper carts as well as filter prefill",
+  "sections": [],
+  "credits": "Duper design by: [Floppy Donkey](discord://-/users/164989359148367873)\nModifications by: [Crispy Cade](discord://-/users/383474409270149121)",
+  "category": {
+    "id": "1467131962740179117",
+    "name": "tree-farms"
+  },
+  "tags": [
+    {
+      "id": "1467144149122813963",
+      "name": "Bich"
+    },
+    {
+      "id": "1467144344426512575",
+      "name": "TnT Chamber"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": null,
+      "name": "Ilmango"
+    }
+  ],
+  "relations": [],
+  "links": [],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 389815,
+      "sha256": "cdf58e039c72f48f91324abaf409a90a307a22c1411a0974654eff2ba8e4eccb",
+      "meta": null,
+      "path": "images/image.png"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image (1).png",
+      "size": 50721,
+      "sha256": "9d5f80e146e3ca3525d5daaf4986981fc72d416b38c7f49446183d574b6ab5f0",
+      "meta": null,
+      "path": "images/image (1).png"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image (2).png",
+      "size": 86750,
+      "sha256": "ea6145794516c191cd6f5b6623e423849b752630340f431e5044853de662915b",
+      "meta": null,
+      "path": "images/image (2).png"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image (3).png",
+      "size": 6590,
+      "sha256": "8f94cbe1cfc01d489fc4bb22a4096279df4cb7a90c120daf59bfa519985ede61",
+      "meta": null,
+      "path": "images/image (3).png"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "Ilmango_Simplest_Tree_Farm_birch_only_one_slime_block.litematic",
+      "size": 2319,
+      "sha256": "89a819a96c1ca54715d361271926ff97ea2622424b5a38bf90168dcc6d8206a3",
+      "meta": null,
+      "path": "schematics/Ilmango_Simplest_Tree_Farm_birch_only_one_slime_block.litematic"
+    }
+  ],
+  "images": [
+    "images/image.png"
+  ],
+  "extras": [
+    {
+      "title": "Hopper Minecart Alignment",
+      "body": "",
+      "images": [
+        "images/image (1).png",
+        "images/image (2).png"
+      ]
+    },
+    {
+      "title": "Filter Prefill",
+      "body": "",
+      "images": [
+        "images/image (3).png"
+      ]
+    }
+  ],
+  "revision": 2,
+  "archivedAt": "2026-03-23T00:37:46.223Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584531751307321479"
+  }
+}
