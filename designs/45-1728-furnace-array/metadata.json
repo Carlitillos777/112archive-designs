@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "id": 45,
+  "slug": "1728-furnace-array",
+  "title": "1728 Furnace Array",
+  "description": "** DO NOT ROTATE, MIRROR OR UNLOAD WHILE RUNNING**",
+  "sections": [
+    {
+      "title": "Included are 2 designs",
+      "body": "- Fully Protected Input contains an array with a fully decked out ui (fuel level and output meters, status lights, control panel) , isBox + isFull checks for both smeltables and fuel, as well as a pause feature\n- Barebones contains an array with only a basic ui, minimal protection and no pause feature"
+    },
+    {
+      "title": "Features",
+      "body": "- Nearly FHL aside from the loaders\n- One box in, one box out\n- Good UI\n- 20 seconds per box minus initial load time"
+    },
+    {
+      "title": "NOTES",
+      "body": "- Useable fuel types are coal, charcoal, blaze rods and blocks of coal\n- The smeltable and fuel type checks are done via the first item in the box. As long as all the contents are smeltable and in stacks of 64 there will be no issues but I recommend against putting multiple item types in one box unless you are careful\n- Chunkloading is left to the user\n- FP array has 1 dc capacity for empty fuel boxes with isFull readout at UI. Extra boxes are burnt\n- Boxes input into the BB array can be less than full but all contents must be full stacks of 64\n- To pre-fill the array with fuel you need to manually close the fence gates holding the chest carts then fill each one, after they are full reopen the fence gates\n- Do not spam the pause lever\n- When the indicator lights are flashing the system is running, when they are static the system is paused \n\n**Version with Carpet Duping as fuel option included at the cost of 5-7mspt**"
+    }
+  ],
+  "credits": "スライトネッコ, Cubicmeter, Kayzm, Pyra, Camphorwood, Acaciachan, javierrubik33, Walter",
+  "category": {
+    "id": "1467135205193154610",
+    "name": "peripherals"
+  },
+  "tags": [
+    {
+      "id": "1467147141938937867",
+      "name": "Furnace Array"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": null,
+      "name": "[Crispy Cade](discord://-/users/383474409270149121)"
+    }
+  ],
+  "relations": [],
+  "links": [],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 6331588,
+      "sha256": "f18796f92d6a80ebc664f60cfd1a2be78b195d543aa9eb9e49733b34b6a3cc28",
+      "meta": null,
+      "path": "images/image.png"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image (4).webp",
+      "size": 458474,
+      "sha256": "ea917c50c3730ef041b227cf3e63f332a404880a0e04e4619f9b48cc6f4d4687",
+      "meta": null,
+      "path": "images/image (4).webp"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "1728_Protected_Input_v1.litematic",
+      "size": 103027,
+      "sha256": "feb5dfc2d70127db723c5f10fb330955c28846d01cc53aedd160d01df91f9128",
+      "meta": null,
+      "path": "schematics/1728_Protected_Input_v1.litematic"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "1728_Barebones_v1.litematic",
+      "size": 63059,
+      "sha256": "15cf1373e747ce516d781512346fa8e205ea89ac8bb3abce5726603a4c98ab3a",
+      "meta": null,
+      "path": "schematics/1728_Barebones_v1.litematic"
+    },
+    {
+      "kind": "schematic",
+      "label": "Uses Carpet Duping",
+      "filename": "1728 Barebones (carpet duping) v1.litematic",
+      "size": 51090,
+      "sha256": "8ebc28e6d7e6b31e9d29dfd16735267a038e8545dea06ce5321fa23531b7294d",
+      "meta": {
+        "size": [
+          145,
+          30,
+          65
+        ],
+        "regions": 1,
+        "totalBlocks": 67733,
+        "dataVersion": 1343
+      },
+      "path": "schematics/1728 Barebones (carpet duping) v1.litematic"
+    }
+  ],
+  "images": [
+    "images/image.png",
+    "images/image (4).webp"
+  ],
+  "extras": [],
+  "revision": 3,
+  "archivedAt": "2026-12-02T12:43:58.579Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584530394101973073"
+  }
+}
