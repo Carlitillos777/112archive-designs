@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "id": 44,
+  "slug": "5-and-17-wide-trenchers",
+  "title": "5 and 17 Wide Trenchers",
+  "description": "Designs by [Aqkrm](discord://-/users/781503242373693451)",
+  "sections": [
+    {
+      "title": "Features",
+      "body": "- Tnt falls straight down unlike previous model\n- Tnt can be pre-placed\n- Observers are much easier to place"
+    }
+  ],
+  "credits": "Retooled 9gt trenchers based off the ones in Scicraft by Masa",
+  "category": {
+    "id": "1467133891373432832",
+    "name": "terraforming"
+  },
+  "tags": [
+    {
+      "id": "1467145559117664420",
+      "name": "Trencher"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": "781503242373693451",
+      "name": "Aqkrm"
+    }
+  ],
+  "relations": [],
+  "links": [],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "17w_9gt_Trencher.png",
+      "size": 2243916,
+      "sha256": "179a07a1409e2bb54efbaf301cf959fb155b3e922e9e8c2ec9f3cc7c9ecc8854",
+      "meta": null,
+      "path": "images/17w_9gt_Trencher.png"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "5w_9gt_Trencher.png",
+      "size": 1388744,
+      "sha256": "acdd44078df69076c3758d1cc0e18482abed08a19229417bb4fc5e278b1ba893",
+      "meta": null,
+      "path": "images/5w_9gt_Trencher.png"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "17w_9gt_Trencher.litematic",
+      "size": 1519,
+      "sha256": "3c5f3e8d733d01f1b7c685e700449809b7ef69d560bcbb7c30ba69c9e563c66b",
+      "meta": null,
+      "path": "schematics/17w_9gt_Trencher.litematic"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "5w_9gt_Trencher.litematic",
+      "size": 1171,
+      "sha256": "42576782c0a9df109837b5026635944b0c0e7da8a449cdb8058cfb4ce82f061e",
+      "meta": null,
+      "path": "schematics/5w_9gt_Trencher.litematic"
+    }
+  ],
+  "images": [
+    "images/17w_9gt_Trencher.png",
+    "images/5w_9gt_Trencher.png"
+  ],
+  "extras": [],
+  "revision": 2,
+  "archivedAt": "2026-10-29T04:37:02.277Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584533761884688455"
+  }
+}
