@@ -2,7 +2,7 @@
 
 **Category:** peripherals  
 **Tags:** Selector Panel  
-**Authors:** [1uu1](discord://-/users/418135861956444170)  
+**Authors:** 1uu1  
 **Archived:** 2026-02-24 (revision 2)
 
 ![1uu1 Selector Panel](images/image.png)
