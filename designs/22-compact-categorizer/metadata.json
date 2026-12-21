@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "id": 22,
+  "slug": "compact-categorizer",
+  "title": "Compact Categorizer",
+  "description": "A simple storage system intended as a main MIS (multi-item sorter) for the typical survival Minecraft player or as a \"day 1\" storage for TMC players",
+  "sections": [
+    {
+      "title": "Features",
+      "body": "- Sorts at ~½-⅔ (~4500-6000/h)\n- Lower relative build complexity and cost\n- Built-in overflow protection and processing\n- Extremely lag efficient"
+    },
+    {
+      "title": "Considerations",
+      "body": "- Lacks parallelization, which affects speed.\n- No 16 stackable handling\n- No unstackable handling"
+    },
+    {
+      "title": "Notes",
+      "body": "- Overflow line can be extended and 16 stackable + unstackable filters can be added if desired\n- Whitelister chest setup instructions and cart prefill levels below"
+    },
+    {
+      "title": "NOTE",
+      "body": "- You can sort up to 54 items per slice if you replace the unstackables with stackables but this is inadvisable as it both increases prefill level and filter complexity."
+    }
+  ],
+  "credits": "Modifications by:  [Crispy Cade](discord://-/users/383474409270149121)",
+  "category": {
+    "id": "1467134245465096406",
+    "name": "full-systems"
+  },
+  "tags": [
+    {
+      "id": "1467136567847031011",
+      "name": "Small"
+    },
+    {
+      "id": "1467136732058353705",
+      "name": "Multi Item Sorting"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": "242784689910317066",
+      "name": "Metamilo"
+    }
+  ],
+  "relations": [],
+  "links": [],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 1029239,
+      "sha256": "cc5e0fd79072c5b86531bbbf97ff13e7c0c2e861a91e5934e30169a7158e899f",
+      "meta": null,
+      "path": "images/image.png"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 987110,
+      "sha256": "6da11701656c0895bceb4418698e1ba3fbb3a6894a0160e8c6e82f3b5d15650d",
+      "meta": null,
+      "path": "images/1_image.png"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 2088,
+      "sha256": "70eaad6ef24b32007404b6e4c18d0dc05393e259567da142e4e19343027f5dcc",
+      "meta": null,
+      "path": "images/2_image.png"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 7448,
+      "sha256": "ea69e224bea5a3dd62b579b39f17c28845d598d8898e88209b1514a14458a0ae",
+      "meta": null,
+      "path": "images/3_image.png"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 4404,
+      "sha256": "d38161291c8b494a0717a6ff0adfa0d3440ede479da58b5cd36f0e39728bd92c",
+      "meta": null,
+      "path": "images/4_image.png"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "1.12_Compact_Categorizer_v1.5.litematic",
+      "size": 7183,
+      "sha256": "25ef36d7b513968476635b9fa913e0ee2b406764a6b31348c8ee4b5b2a9f8b48",
+      "meta": null,
+      "path": "schematics/1.12_Compact_Categorizer_v1.5.litematic"
+    },
+    {
+      "kind": "schematic",
+      "label": "Version without Deco",
+      "filename": "1.12_Compact_Categorizer_v1.5_no_deco.litematic",
+      "size": 5676,
+      "sha256": "0f3a5e30a382a8b51809cc728a37e0c01ad7d04491b4aca14cc445788f731993",
+      "meta": null,
+      "path": "schematics/1.12_Compact_Categorizer_v1.5_no_deco.litematic"
+    }
+  ],
+  "images": [
+    "images/image.png",
+    "images/1_image.png"
+  ],
+  "extras": [
+    {
+      "title": "How to configure whitelister chests",
+      "body": "Remove one Blocker Item per Filtered Item added, if the Filtered Item is a 16-Stackable, remove 4 Blocker Items instead",
+      "images": [
+        "images/4_image.png",
+        "images/3_image.png"
+      ]
+    },
+    {
+      "title": "Cart Prefill",
+      "body": "",
+      "images": [
+        "images/2_image.png"
+      ]
+    }
+  ],
+  "revision": 2,
+  "archivedAt": "2026-04-17T23:34:40.643Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584532020174913669"
+  }
+}
