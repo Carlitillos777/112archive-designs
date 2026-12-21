@@ -331,6 +331,16 @@
     "updatedAt": "2026-12-21T10:55:08.600Z"
   },
   {
+    "id": 34,
+    "slug": "48k-cobble-farm",
+    "title": "48k Cobble Farm",
+    "category": "misc-farms",
+    "tags": [
+      "Cobble"
+    ],
+    "updatedAt": "2026-12-21T10:55:50.903Z"
+  },
+  {
     "id": 45,
     "slug": "1728-furnace-array",
     "title": "1728 Furnace Array",

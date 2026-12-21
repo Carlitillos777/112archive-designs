@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": 34,
+  "slug": "48k-cobble-farm",
+  "title": "48k Cobble Farm",
+  "description": "Simple cobble farm designed for early game use since it only needs 2 slime balls and 7 quartz.",
+  "sections": [
+    {
+      "title": "Rates",
+      "body": "48k/h Cobblestone"
+    }
+  ],
+  "credits": "",
+  "category": {
+    "id": "1467132320287953017",
+    "name": "misc-farms"
+  },
+  "tags": [
+    {
+      "id": "1467145236789723136",
+      "name": "Cobble"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": null,
+      "name": "Kenny"
+    }
+  ],
+  "relations": [],
+  "links": [],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "Kenny_48k_Cobble_Farm.png",
+      "size": 2151830,
+      "sha256": "618a2062abbee5665e996cdf75b5d5100e371f93d91c39700a166a68654ba769",
+      "meta": null,
+      "path": "images/Kenny_48k_Cobble_Farm.png"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "Kenny_48k_Cobble_Farm.litematic",
+      "size": 1958,
+      "sha256": "e53823b5f87e4952dd79aaf7958b4b53899b3e7a62d71c4ecc5da7eba61c319f",
+      "meta": null,
+      "path": "schematics/Kenny_48k_Cobble_Farm.litematic"
+    }
+  ],
+  "images": [
+    "images/Kenny_48k_Cobble_Farm.png"
+  ],
+  "extras": [],
+  "revision": 2,
+  "archivedAt": "2026-10-26T08:20:43.352Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584532870456938516"
+  }
+}
