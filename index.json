@@ -145,6 +145,16 @@
     "updatedAt": "2026-12-18T12:08:26.368Z"
   },
   {
+    "id": 17,
+    "slug": "smart-tnt-grid",
+    "title": "Smart TnT Grid",
+    "category": "terraforming",
+    "tags": [
+      "World Eater"
+    ],
+    "updatedAt": "2026-12-18T12:08:28.341Z"
+  },
+  {
     "id": 45,
     "slug": "1728-furnace-array",
     "title": "1728 Furnace Array",

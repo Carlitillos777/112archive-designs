@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "id": 17,
+  "slug": "smart-tnt-grid",
+  "title": "Smart TnT Grid",
+  "description": "TnT grid using pulse length to time the explosions for max block breaking\n\n- If you want a flat floor dispenser height should be 120 blocks above\nmelons for the dispensers should be 10 blocks above highest ground level",
+  "sections": [],
+  "credits": "",
+  "category": {
+    "id": "1467133891373432832",
+    "name": "terraforming"
+  },
+  "tags": [
+    {
+      "id": "1467145507691434178",
+      "name": "World Eater"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": "164989359148367873",
+      "name": "Floppy Donkey"
+    }
+  ],
+  "relations": [],
+  "links": [],
+  "files": [
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "Floppy_Smart_TnT_Grid_272.litematic",
+      "size": 13794,
+      "sha256": "d99385c162c88723f1991f2190e16eb669f7501c4ce98fc785d6616bfd934a50",
+      "meta": null,
+      "path": "schematics/Floppy_Smart_TnT_Grid_272.litematic"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "Floppy_TnT_Grid_length_extension.litematic",
+      "size": 662,
+      "sha256": "e68158f16a8d685560ff5d76a785d582afdd147b1b765a247817d7f0fea489bb",
+      "meta": null,
+      "path": "schematics/Floppy_TnT_Grid_length_extension.litematic"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "Floppy_TnT_Grid_width_extension.litematic",
+      "size": 615,
+      "sha256": "bf76362d5e98bee42dfec83b0ec953b289798d49f0c8b0dec85e3c7493b7e6c4",
+      "meta": null,
+      "path": "schematics/Floppy_TnT_Grid_width_extension.litematic"
+    },
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 1374744,
+      "sha256": "7dd2464811eb53e91afc4b179a8b3b85d3a134f9609663d8f498767121854438",
+      "meta": null,
+      "path": "images/image.png"
+    }
+  ],
+  "images": [
+    "images/image.png"
+  ],
+  "extras": [],
+  "revision": 1,
+  "archivedAt": "2026-03-23T00:17:08.306Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584531571572998216"
+  }
+}
