@@ -1,5 +1,15 @@
 [
   {
+    "id": 3,
+    "slug": "small-slider-top-display",
+    "title": "Small Slider Top Display",
+    "category": "box-displays",
+    "tags": [
+      "Top Display"
+    ],
+    "updatedAt": "2026-12-18T12:07:55.563Z"
+  },
+  {
     "id": 45,
     "slug": "1728-furnace-array",
     "title": "1728 Furnace Array",

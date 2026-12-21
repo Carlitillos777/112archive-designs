@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": 3,
+  "slug": "small-slider-top-display",
+  "title": "Small Slider Top Display",
+  "description": "A small 1.12 compatible top display designed for quad bulks.",
+  "sections": [
+    {
+      "title": "Features",
+      "body": "- Seamless UI\n- Global first box placement (triggered by the repeater line on top of the dispenser)\n- Auto box replacement when emptied"
+    },
+    {
+      "title": "Cons",
+      "body": "- Breaks if you empty the next box before the slider resets"
+    }
+  ],
+  "credits": "",
+  "category": {
+    "id": "1467158319134408745",
+    "name": "box-displays"
+  },
+  "tags": [
+    {
+      "id": "1467158619937046652",
+      "name": "Top Display"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": null,
+      "name": "[Ragdoll Willy](discord://-/users/460316892976906261)"
+    }
+  ],
+  "relations": [],
+  "links": [],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 377269,
+      "sha256": "fdd1357268b4b79983c63cc7718b08b3a879754408207ee267487213ef647a05",
+      "meta": null,
+      "path": "images/image.png"
+    }
+  ],
+  "images": [
+    "images/image.png"
+  ],
+  "extras": [],
+  "revision": 1,
+  "archivedAt": "2026-02-12T20:42:54.125Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584530474733277204"
+  }
+}
