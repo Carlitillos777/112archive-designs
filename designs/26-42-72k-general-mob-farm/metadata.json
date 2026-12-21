@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "id": 26,
+  "slug": "42-72k-general-mob-farm",
+  "title": "42-72k General Mob Farm",
+  "description": "Don't leave while running",
+  "sections": [],
+  "credits": "",
+  "category": {
+    "id": "1467131654219894878",
+    "name": "mob-farms"
+  },
+  "tags": [
+    {
+      "id": "1467143846331809857",
+      "name": "Hostile"
+    },
+    {
+      "id": "1467143908256649327",
+      "name": "Single Dim"
+    },
+    {
+      "id": "1467143997419159623",
+      "name": "Single Mobcap"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": "211785623701422081",
+      "name": "Ilmango"
+    }
+  ],
+  "relations": [],
+  "links": [],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 1721006,
+      "sha256": "814172504289ceab53e5e9a119f43412c31c4e58d1740ec6d43bb973ddc22ced",
+      "meta": null,
+      "path": "images/image.png"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "42k_General_Mob_Farm_by_Ilmango.litematic",
+      "size": 5573,
+      "sha256": "db78e26098d38b1fa8f352e031697cd5ef70491c8c559c99e16208453b528cfc",
+      "meta": null,
+      "path": "schematics/42k_General_Mob_Farm_by_Ilmango.litematic"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "72k_General_Mob_Farm_by_Ilmango.litematic",
+      "size": 10750,
+      "sha256": "de8831d97bbe72f3e4814b8d55ece7480a9581f6d04ac5476bcca10ba4d16d8c",
+      "meta": null,
+      "path": "schematics/72k_General_Mob_Farm_by_Ilmango.litematic"
+    }
+  ],
+  "images": [
+    "images/image.png"
+  ],
+  "extras": [],
+  "revision": 1,
+  "archivedAt": "2026-05-26T23:25:57.846Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584532284260876388"
+  }
+}
