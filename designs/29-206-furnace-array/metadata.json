@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": 29,
+  "slug": "206-furnace-array",
+  "title": "206 Furnace Array",
+  "description": "**Features**\n- Extremely fuel efficient\n- 4x hopperspeed\n- Very little prefill",
+  "sections": [
+    {
+      "title": "Notes",
+      "body": "- Only works with coal or charcoal\n- Does not have shulker box input"
+    }
+  ],
+  "credits": "",
+  "category": {
+    "id": "1467135205193154610",
+    "name": "peripherals"
+  },
+  "tags": [
+    {
+      "id": "1467147141938937867",
+      "name": "Furnace Array"
+    }
+  ],
+  "authors": [
+    {
+      "discordId": null,
+      "name": "Nukelawe"
+    }
+  ],
+  "relations": [],
+  "links": [],
+  "files": [
+    {
+      "kind": "image",
+      "label": "",
+      "filename": "image.png",
+      "size": 4262032,
+      "sha256": "f8ac3cef394afef0cc8c19138263888c88ae889bd94a006763d7563898bc6dda",
+      "meta": null,
+      "path": "images/image.png"
+    },
+    {
+      "kind": "schematic",
+      "label": "",
+      "filename": "206_Furnace_Array_by_Nukelawe.litematic",
+      "size": 18975,
+      "sha256": "765777b0a66538ab02b1bafe7f0bdde4ebb86048b5bb309feb0f2c38cc9bdd7d",
+      "meta": null,
+      "path": "schematics/206_Furnace_Array_by_Nukelawe.litematic"
+    }
+  ],
+  "images": [
+    "images/image.png"
+  ],
+  "extras": [],
+  "revision": 1,
+  "archivedAt": "2026-05-27T00:30:46.486Z",
+  "discord": {
+    "submissionThread": null,
+    "archiveThread": "1584532556076818574"
+  }
+}
