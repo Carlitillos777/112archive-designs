@@ -42,18 +42,27 @@
     {
       "kind": "schematic",
       "label": "",
-      "filename": "Kenny_48k_Cobble_Farm.litematic",
+      "filename": "Kenny 48k Cobble Farm.litematic",
       "size": 1958,
       "sha256": "e53823b5f87e4952dd79aaf7958b4b53899b3e7a62d71c4ecc5da7eba61c319f",
-      "meta": null,
-      "path": "schematics/Kenny_48k_Cobble_Farm.litematic"
+      "meta": {
+        "size": [
+          13,
+          19,
+          13
+        ],
+        "regions": 1,
+        "totalBlocks": 729,
+        "dataVersion": 1343
+      },
+      "path": "schematics/Kenny 48k Cobble Farm.litematic"
     }
   ],
   "images": [
     "images/Kenny_48k_Cobble_Farm.png"
   ],
   "extras": [],
-  "revision": 2,
+  "revision": 3,
   "archivedAt": "2026-10-26T08:20:43.352Z",
   "discord": {
     "submissionThread": null,

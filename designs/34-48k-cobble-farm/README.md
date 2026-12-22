@@ -3,7 +3,7 @@
 **Category:** misc-farms  
 **Tags:** Cobble  
 **Authors:** Kenny  
-**Archived:** 2026-10-26 (revision 2)
+**Archived:** 2026-10-26 (revision 3)
 
 ![48k Cobble Farm](images/Kenny_48k_Cobble_Farm.png)
 
@@ -15,7 +15,7 @@ Simple cobble farm designed for early game use since it only needs 2 slime balls
 
 ## Files
 
-- [Kenny_48k_Cobble_Farm.litematic](schematics/Kenny_48k_Cobble_Farm.litematic)
+- [Kenny 48k Cobble Farm.litematic](schematics/Kenny%2048k%20Cobble%20Farm.litematic)
 
 [Discussion on Discord](https://discord.com/channels/1466834341559795829/1584532870456938516)
 
